@@ -1,0 +1,87 @@
+name: Restore binary assets
+
+# One-time transfer: the Muse GitHub connector pushes UTF-8 text only, so
+# binary assets arrive base64-encoded under .github/asset-transfer/ with a
+# SHA-256 manifest. Once every chunk is present this workflow decodes them
+# to their real paths, verifies hashes, removes the encoded files and
+# commits the actual binary assets. Safe to delete afterwards.
+on:
+  push:
+    branches: [main]
+    paths: [".github/asset-transfer/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: restore-assets
+  # pages deploy below shares this run
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and verify assets
+        id: decode
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, sys
+          manifest = pathlib.Path(".github/asset-transfer/manifest.json")
+          if not manifest.exists():
+              print("manifest not present yet"); sys.exit(0)
+          entries = json.loads(manifest.read_text())["files"]
+          missing = [e["b64"] for e in entries if not pathlib.Path(e["b64"]).exists()]
+          if missing:
+              print(f"waiting for {len(missing)} more chunk(s)"); sys.exit(0)
+          for e in entries:
+              data = base64.b64decode(pathlib.Path(e["b64"]).read_bytes())
+              assert len(data) == e["size"], e["path"]
+              assert hashlib.sha256(data).hexdigest() == e["sha256"], e["path"]
+              out = pathlib.Path(e["path"]); out.parent.mkdir(parents=True, exist_ok=True)
+              out.write_bytes(data)
+          print(f"decoded and verified {len(entries)} binary assets")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh: fh.write("done=true\n")
+          PY
+      - name: Commit restored assets
+        if: steps.decode.outputs.done == 'true'
+        run: |
+          rm -rf .github/asset-transfer
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Restore binary assets (images, videos, icon) at full quality"
+          git push
+      - name: Build static export for GitHub Pages
+        if: steps.decode.outputs.done == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install and build
+        if: steps.decode.outputs.done == 'true'
+        env:
+          GITHUB_PAGES: "true"
+          NEXT_PUBLIC_BASE_PATH: /alkora-chemicals
+          NEXT_PUBLIC_SITE_URL: https://dakshiot.github.io/alkora-chemicals
+        run: |
+          npm ci
+          npm run build
+      - name: Configure Pages
+        if: steps.decode.outputs.done == 'true'
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload Pages artifact
+        if: steps.decode.outputs.done == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./out
+      - name: Deploy to GitHub Pages
+        if: steps.decode.outputs.done == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
