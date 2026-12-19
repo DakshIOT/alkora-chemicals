@@ -1,0 +1,244 @@
+{
+ "files": [
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-110-2.jpg.b64",
+   "path": "assets/alkora/ah-110-2.jpg",
+   "size": 178706,
+   "sha256": "1a667740e947d548a91e4a6268f6e0721c29542e18daab798e83a91511c73f84"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-110-3.jpg.b64",
+   "path": "assets/alkora/ah-110-3.jpg",
+   "size": 133932,
+   "sha256": "7e61531369ffbaa313dac7d4fb7bf1a737a3d1e9e39edd3a8d5f6f39105dc5c1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-60-2.jpg.b64",
+   "path": "assets/alkora/ah-60-2.jpg",
+   "size": 161512,
+   "sha256": "cc68601220cc8f84e5378cb56d786bbf089dc238fbdcb3ea2c038b1d693f2bf0"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-60-3.jpg.b64",
+   "path": "assets/alkora/ah-60-3.jpg",
+   "size": 175734,
+   "sha256": "da731619ddd0e36eda5736fec4994e3e8ec4db2d44fcfcc5e74dc15d5223c6d9"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-75-2.jpg.b64",
+   "path": "assets/alkora/ah-75-2.jpg",
+   "size": 152175,
+   "sha256": "dca886e61b9e71eec2aa351369cd57a20be6e72be3376545d7c178367d8b08e8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-75-3.jpg.b64",
+   "path": "assets/alkora/ah-75-3.jpg",
+   "size": 94133,
+   "sha256": "df567c7817589837a31c2094bc53079b2cd3b4151e25b4048530377557313523"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-90-2.jpg.b64",
+   "path": "assets/alkora/ah-90-2.jpg",
+   "size": 150621,
+   "sha256": "07dff147e4196be83c8fe5ff53ef2b066e3b64a6560ac52eb18da955219a4806"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-90-3.jpg.b64",
+   "path": "assets/alkora/ah-90-3.jpg",
+   "size": 169779,
+   "sha256": "bd49f16dc48da460248e899b40762029100f49479b027fd3a7736ee993f5b663"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-240-2.jpg.b64",
+   "path": "assets/alkora/ak-240-2.jpg",
+   "size": 145653,
+   "sha256": "2787f774e7d6ede9e94fd5f7304b7b4411e66733e65c294a1466ec178571299a"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-240-3.jpg.b64",
+   "path": "assets/alkora/ak-240-3.jpg",
+   "size": 164590,
+   "sha256": "de25c1ec86f0c74d03d57bb5cc6076b295c9466d1f9d9e21cc0fbaf6ecaea514"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-320-2.jpg.b64",
+   "path": "assets/alkora/ak-320-2.jpg",
+   "size": 180719,
+   "sha256": "bacc8bd2bd4ed4e8463be00112438c8a59d8a90dd7db175608615605e338c872"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-320-3.jpg.b64",
+   "path": "assets/alkora/ak-320-3.jpg",
+   "size": 119240,
+   "sha256": "7bf8bdc6bae86b91e57d7ce385a998863a1d1da50fda223d09d2a29cb5943f85"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-410-2.jpg.b64",
+   "path": "assets/alkora/ak-410-2.jpg",
+   "size": 79781,
+   "sha256": "e458ab08b134fa60b41b0e314757cc835a814fecee1be8826e43273c6cddb123"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-410-3.jpg.b64",
+   "path": "assets/alkora/ak-410-3.jpg",
+   "size": 128571,
+   "sha256": "eb5e13bd20b67c8ac812828daa455464b86c5d16842c2e3e0a4a88a39aee808c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-515-2.jpg.b64",
+   "path": "assets/alkora/ak-515-2.jpg",
+   "size": 179709,
+   "sha256": "d686385cb32bd668deb0b9a6a890762b85de86b0a4273544845af0c8f899ea8f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-515-3.jpg.b64",
+   "path": "assets/alkora/ak-515-3.jpg",
+   "size": 130609,
+   "sha256": "e768130b1c6b0cba3eee8f1eeb34166a11292358a646e549f7e7418a771f7d18"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-620-2.jpg.b64",
+   "path": "assets/alkora/ak-620-2.jpg",
+   "size": 166758,
+   "sha256": "9dee30dd4f00806466c2d7060ab0434b5d8dc6fef4e95fa681ed02189d314ca5"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-620-3.jpg.b64",
+   "path": "assets/alkora/ak-620-3.jpg",
+   "size": 201377,
+   "sha256": "bcbea67992f202c0d14e2ce09df03f992a57951a8cb51c3fae60e7f1c90622a8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-730-2.jpg.b64",
+   "path": "assets/alkora/ak-730-2.jpg",
+   "size": 79690,
+   "sha256": "7fe0c8230098b5eac23f460d18d1f0dda41b5af409dff206dc6b5c2e99ee27bc"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-730-3.jpg.b64",
+   "path": "assets/alkora/ak-730-3.jpg",
+   "size": 93080,
+   "sha256": "67a51c2275fd71744c6b96176de705ac67e8da777260c3e141fb3ac90ab17de6"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-450-2.jpg.b64",
+   "path": "assets/alkora/ep-450-2.jpg",
+   "size": 144642,
+   "sha256": "d85d113751ed7defaa0148d7ef1704e223d053fbe7c24c0e765f18150374fa1d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-450-3.jpg.b64",
+   "path": "assets/alkora/ep-450-3.jpg",
+   "size": 157793,
+   "sha256": "bb1157582e04a31a0726e5458179f7675bcf3507ec3eb9843791431ef9d59f16"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-520-2.jpg.b64",
+   "path": "assets/alkora/ep-520-2.jpg",
+   "size": 102527,
+   "sha256": "5fea89e6b2abef6e943f620dd253e108cd8e0ce507d5440f01647b2ca056ce38"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-520-3.jpg.b64",
+   "path": "assets/alkora/ep-520-3.jpg",
+   "size": 172584,
+   "sha256": "4b87032002f8ee599b1a1f6443684ff93b0a85eb94d37aee1ae46c8c55d15b48"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-610-2.jpg.b64",
+   "path": "assets/alkora/ep-610-2.jpg",
+   "size": 162203,
+   "sha256": "d1db91d4fe8cf5cbfa85d9e3facd69106f0626444095b75e1aad5e61e5f10a11"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-610-3.jpg.b64",
+   "path": "assets/alkora/ep-610-3.jpg",
+   "size": 201544,
+   "sha256": "49be306eb7b66d530bc7e7132343848f3d5c7433861430d1f3a3b70879f4f051"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-720-2.jpg.b64",
+   "path": "assets/alkora/ep-720-2.jpg",
+   "size": 157321,
+   "sha256": "54e31cb507e654f045d111301bdb5835d0767d48082afd55bb9c390a12d4de44"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-720-3.jpg.b64",
+   "path": "assets/alkora/ep-720-3.jpg",
+   "size": 158790,
+   "sha256": "07ca5b306e69bae8d4b15a5459b8628320a4f9c51ca925cc7f22a0ddc8d5de8f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-810-2.jpg.b64",
+   "path": "assets/alkora/ep-810-2.jpg",
+   "size": 111316,
+   "sha256": "0d285c1aa1ed81ae40ca4130c9ee8a57b4ef78af40bc21289613e07dd7983549"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-810-3.jpg.b64",
+   "path": "assets/alkora/ep-810-3.jpg",
+   "size": 77850,
+   "sha256": "965c2c0680686454561c67a5f22402371cd5610b505a7f81dadb5960d2daa259"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-120-2.jpg.b64",
+   "path": "assets/alkora/pe-120-2.jpg",
+   "size": 151758,
+   "sha256": "c94dbc79c236925c05289e1ee625c8d57e2436fdc693f41d0e90fc1fa2c4bd95"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-120-3.jpg.b64",
+   "path": "assets/alkora/pe-120-3.jpg",
+   "size": 228501,
+   "sha256": "dc75c3f972726bbb790e4dfdedbb5ae1548491c69d4a0589d649f48c0d3c0c07"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-230-2.jpg.b64",
+   "path": "assets/alkora/pe-230-2.jpg",
+   "size": 189473,
+   "sha256": "aa35e275d90fff8ba19b58a7e0e0ca2ec7b74c06b4cb350f75d4e045cc890c37"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-230-3.jpg.b64",
+   "path": "assets/alkora/pe-230-3.jpg",
+   "size": 180963,
+   "sha256": "b1633fb7a35c1ab1232c0bcf023b1953cd2f5d9be342f19b7802159c9d8d9a52"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-340-2.jpg.b64",
+   "path": "assets/alkora/pe-340-2.jpg",
+   "size": 188714,
+   "sha256": "37f5b8e99fd2ddf1e5b920a04e65f005825ae4ef9d12e7a829ed53766fec2444"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-340-3.jpg.b64",
+   "path": "assets/alkora/pe-340-3.jpg",
+   "size": 149790,
+   "sha256": "441e8a72a553355df40974fa71b97119fb2336e4575bcabc28cbc8f893d68273"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-450-2.jpg.b64",
+   "path": "assets/alkora/pe-450-2.jpg",
+   "size": 147257,
+   "sha256": "eca82680cd383a2e5e8db16842716ce52a7c4e84c8c2ff0152901e1b9adc5fb8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-450-3.jpg.b64",
+   "path": "assets/alkora/pe-450-3.jpg",
+   "size": 127205,
+   "sha256": "16ec50551408e86937973abfa9e5e268a851b19f4ce7a831f1a553e781a88b0d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-560-2.jpg.b64",
+   "path": "assets/alkora/pe-560-2.jpg",
+   "size": 192005,
+   "sha256": "bc8f43d2d65e4758bf46143bb365970ad066c3de0c819a9fd07a67b7a5cd039c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-560-3.jpg.b64",
+   "path": "assets/alkora/pe-560-3.jpg",
+   "size": 166454,
+   "sha256": "db89573773f1c256977387894248002a068e16ed367bd59338485de475f74d43"
+  }
+ ]
+}
