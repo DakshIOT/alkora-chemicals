@@ -1,0 +1,8 @@
+{
+  "description": "A seven-page classic ecommerce website recreated from the user's uploaded PDF UI design, with its content, sections and imagery matched to the design.",
+  "entry": "index.html",
+  "name": "Alkora Chemicals",
+  "platformVersion": 15,
+  "runtime": "static",
+  "slug": "resynova-classic-ecommerce"
+}
