@@ -1,0 +1,688 @@
+{
+ "files": [
+  {
+   "path": "app/icon.png",
+   "size": 3709,
+   "sha256": "5881156b9d4c713413392711c0036125cdc799f69b47164a47f2822708ea17d1",
+   "b64": ".github/asset-transfer/0000.b64"
+  },
+  {
+   "path": "public/images/alkora/about-story.jpg",
+   "size": 173211,
+   "sha256": "49700ff638fad2b347417dc53ffe6e219b62b2494681b650fc10def8a9a2dce0",
+   "b64": ".github/asset-transfer/0001.b64"
+  },
+  {
+   "path": "public/images/alkora/app-automotive.jpg",
+   "size": 59595,
+   "sha256": "e031769358ab3d90cbd3d344d0c801deb25371807acf74d532c13c3c9b9b3679",
+   "b64": ".github/asset-transfer/0002.b64"
+  },
+  {
+   "path": "public/images/alkora/app-decorative.jpg",
+   "size": 85957,
+   "sha256": "eed1db5750343c4061021d3f7e77394398c5b22260ebba2df29f5a5665f5b947",
+   "b64": ".github/asset-transfer/0003.b64"
+  },
+  {
+   "path": "public/images/alkora/app-flooring.jpg",
+   "size": 88878,
+   "sha256": "7702262cff3abe1e1bd77f320318601ee4a283c8076303e0dd835593f3422190",
+   "b64": ".github/asset-transfer/0004.b64"
+  },
+  {
+   "path": "public/images/alkora/app-marine.jpg",
+   "size": 97288,
+   "sha256": "998e537499ac87bc82234090bfb20d0bb69a2161c73bcbcaf4557c8517fbf028",
+   "b64": ".github/asset-transfer/0005.b64"
+  },
+  {
+   "path": "public/images/alkora/app-metal.jpg",
+   "size": 103305,
+   "sha256": "cf94f2184331f09444a5a957ff3d5901e57c061c229fe2976e8d383fc786add7",
+   "b64": ".github/asset-transfer/0006.b64"
+  },
+  {
+   "path": "public/images/alkora/app-powder.jpg",
+   "size": 108494,
+   "sha256": "ed432e71cacd80cb5c637c8ec4a065d2363228ff5e995fc4ed3b4ae6fa5add6f",
+   "b64": ".github/asset-transfer/0007.b64"
+  },
+  {
+   "path": "public/images/alkora/app-tank.jpg",
+   "size": 96088,
+   "sha256": "57772c64edf83e9db6862b2315299a993636ee11f9396a82da515dd567998b9b",
+   "b64": ".github/asset-transfer/0008.b64"
+  },
+  {
+   "path": "public/images/alkora/app-waterproofing.jpg",
+   "size": 81285,
+   "sha256": "945a5cf667610fa2a3d9779c6b73d6b8e548679c40a685d0ade3b5542703c5d6",
+   "b64": ".github/asset-transfer/0009.b64"
+  },
+  {
+   "path": "public/images/alkora/cat-alkyd.jpg",
+   "size": 120572,
+   "sha256": "dfd170f26f755d4f47380967705865fb93376ded9ed9551e2891ec571a6a3f9d",
+   "b64": ".github/asset-transfer/0010.b64"
+  },
+  {
+   "path": "public/images/alkora/cat-amine.jpg",
+   "size": 69663,
+   "sha256": "797adf7d57b8e265e51f8602ab20ed5f14d55c403b968bb0704fe5b2b1213eec",
+   "b64": ".github/asset-transfer/0011.b64"
+  },
+  {
+   "path": "public/images/alkora/cat-epoxy.jpg",
+   "size": 104895,
+   "sha256": "cbff234046bdd870343aade6305021966e1cc4ef60cf31418381a15057f39f35",
+   "b64": ".github/asset-transfer/0012.b64"
+  },
+  {
+   "path": "public/images/alkora/cat-polyester.jpg",
+   "size": 120716,
+   "sha256": "3b819033beb4e6e3b2cc169d3c4ea2d5202f4619a058293e0ea45ac6073f1399",
+   "b64": ".github/asset-transfer/0013.b64"
+  },
+  {
+   "path": "public/images/alkora/contact-lab.jpg",
+   "size": 175541,
+   "sha256": "41ec06c1c464f62c5dd53fc543c28368e8799ba33bae885b0cf3df57331fe21b",
+   "b64": ".github/asset-transfer/0014.b64"
+  },
+  {
+   "path": "public/images/alkora/contact-map.jpg",
+   "size": 202309,
+   "sha256": "88ab9c30c0a8aa49217d485d51f4c6acd1e9a67861e27650b6f80b1e7581a815",
+   "b64": ".github/asset-transfer/0015.b64"
+  },
+  {
+   "path": "public/images/alkora/cta.jpg",
+   "size": 154063,
+   "sha256": "eb8463f23f3a4941959245ad0f06bc235e6d1da56c75350c417b23a2cbfca410",
+   "b64": ".github/asset-transfer/0016.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ah-110.jpg",
+   "size": 257161,
+   "sha256": "57539c6f4a926d89e72a8f98f8c1f6d61704fca659fa076dd2c47c52a4ccd246",
+   "b64": ".github/asset-transfer/0017.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ah-60.jpg",
+   "size": 66823,
+   "sha256": "78547071310f17b1dae66b616c9a7e2976ac7cd0614aa6c98ebd83a885807fc9",
+   "b64": ".github/asset-transfer/0018.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ah-75.jpg",
+   "size": 99332,
+   "sha256": "54a2b9c89ccc9311e7ffa9027e060ebc7b6e67a16264b1ea55c047998af8b646",
+   "b64": ".github/asset-transfer/0019.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ah-90.jpg",
+   "size": 231637,
+   "sha256": "eb5542a694b7ac53a59b4044f2a7a2a7b1d843c3dd293fff1533ad9a616ca060",
+   "b64": ".github/asset-transfer/0020.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-240.jpg",
+   "size": 92453,
+   "sha256": "31be401c8a4a66f880fbf82655242f64b44ea1d4cf41d2306faa33f402321894",
+   "b64": ".github/asset-transfer/0021.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-320.jpg",
+   "size": 87690,
+   "sha256": "ee47440d18e1765cd3084ea5b6f2e22337be338ea21bde0190bd919b9e24de25",
+   "b64": ".github/asset-transfer/0022.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-410.jpg",
+   "size": 105242,
+   "sha256": "52595aef10e2647308a0d4c76abc8706658259a519641aa8501ba0ccc026af21",
+   "b64": ".github/asset-transfer/0023.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-515.jpg",
+   "size": 188303,
+   "sha256": "723112c35f2d1cfb5b6ec47687b773a2197d9715af67ac45b88a29047ce93bf2",
+   "b64": ".github/asset-transfer/0024.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-620.jpg",
+   "size": 191353,
+   "sha256": "fb6432fc085b7002c805406e7f4f422b82040bac596a81ac4c28c131d8555062",
+   "b64": ".github/asset-transfer/0025.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ak-730.jpg",
+   "size": 145429,
+   "sha256": "6bbdec812b59ec232dcf7200a702f252a47eef762f2aec17bd3cb5a906f23972",
+   "b64": ".github/asset-transfer/0026.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ep-450.jpg",
+   "size": 175924,
+   "sha256": "38f48e11bcda3d165bf620fef3bc98d430afb0fc61221c7ce6fd5837259596cf",
+   "b64": ".github/asset-transfer/0027.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ep-520.jpg",
+   "size": 159606,
+   "sha256": "9b236e2c7e4a755b36f99c702f48433156ed1f10faa37db53aaac795df3b411d",
+   "b64": ".github/asset-transfer/0028.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ep-610.jpg",
+   "size": 103300,
+   "sha256": "ae2b2e30edd11c6942bca72f95c4def615221290fb0d4a6adad4f9d53bdefe0b",
+   "b64": ".github/asset-transfer/0029.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ep-720.jpg",
+   "size": 84605,
+   "sha256": "dbec25ca69c69ff38c51bde6d9a634ccd6e0e4361f3d682222c6c489aab4b8b4",
+   "b64": ".github/asset-transfer/0030.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-ep-810.jpg",
+   "size": 142167,
+   "sha256": "1457078cc03b10298fd5a112e4716abaa525e252b6cd128ef03c9cfe7db51d58",
+   "b64": ".github/asset-transfer/0031.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-pe-120.jpg",
+   "size": 160157,
+   "sha256": "33603b52fa9803566669e2fcfe66e6807648ec8de27718d8fb045bdd1b8a8294",
+   "b64": ".github/asset-transfer/0032.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-pe-230.jpg",
+   "size": 79401,
+   "sha256": "23bd408c7d1341d81a2527d57ddfb2be6f8293ffed5c609cc565d757bf891758",
+   "b64": ".github/asset-transfer/0033.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-pe-340.jpg",
+   "size": 157026,
+   "sha256": "ee864dff76c965c5a3c926f0bb22ff74f808e4b839d04af535dcfa7093923946",
+   "b64": ".github/asset-transfer/0034.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-pe-450.jpg",
+   "size": 232137,
+   "sha256": "38a23b7b8a037c6cdff9d8deef9716aa751c79237077cde93313b244093e2498",
+   "b64": ".github/asset-transfer/0035.b64"
+  },
+  {
+   "path": "public/images/alkora/grade-pe-560.jpg",
+   "size": 85068,
+   "sha256": "8c2992327a9babb8945ac6bcd3746cf683feccffe696b2e553304bc2d8617a1d",
+   "b64": ".github/asset-transfer/0036.b64"
+  },
+  {
+   "path": "public/images/alkora/hero-slide-epoxy.jpg",
+   "size": 89427,
+   "sha256": "0d6daa679e913d6d7a7c56c6f3dfb7dae054298f4a25accee8fcb644ca4bfc84",
+   "b64": ".github/asset-transfer/0037.b64"
+  },
+  {
+   "path": "public/images/alkora/hero-slide-lab.jpg",
+   "size": 63940,
+   "sha256": "16b24dc4954bef2307b9bac0e0b636db433de9e32dfe184753514b7496327238",
+   "b64": ".github/asset-transfer/0038.b64"
+  },
+  {
+   "path": "public/images/alkora/hero-tanks.jpg",
+   "size": 137971,
+   "sha256": "2520bdc5542bd09531a423e4c8d82a291d339910092942bb233f69f406e84e8e",
+   "b64": ".github/asset-transfer/0039.b64"
+  },
+  {
+   "path": "public/images/alkora/hero.jpg",
+   "size": 522150,
+   "sha256": "ce63f22d64643f44a5156e2b652d8609f578f5bb06401c37ee32136f65ae6031",
+   "b64": ".github/asset-transfer/0040.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-adhesives.jpg",
+   "size": 64882,
+   "sha256": "5e9fa5fe6eb9d7ddb4b5648bba2b2a026108cefd0db7e9878867317a1d22cc42",
+   "b64": ".github/asset-transfer/0041.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-automotive.jpg",
+   "size": 104360,
+   "sha256": "a81edd74bcee5e21f9aed7bff38fce1214ab894630f17c217d2693f2553acb23",
+   "b64": ".github/asset-transfer/0042.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-construction.jpg",
+   "size": 90430,
+   "sha256": "d7019fecbf6b1aa66c6a943cca030a9a49fdcddbc69781f76fbd94ae3bd2abd0",
+   "b64": ".github/asset-transfer/0043.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-frp.jpg",
+   "size": 60928,
+   "sha256": "b9992618cdb41f90f3a8aa169ef755357542222885630c75edcb92cf4447348e",
+   "b64": ".github/asset-transfer/0044.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-marine.jpg",
+   "size": 86501,
+   "sha256": "47520e1619e0e3892663a5a4ada700dfbecb327586d747a3b3b38e69fbb18869",
+   "b64": ".github/asset-transfer/0045.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-paints.jpg",
+   "size": 82691,
+   "sha256": "30fca4f496a23c57dca19d1420aa69a5752080931775a504fa03a71e0e7e763e",
+   "b64": ".github/asset-transfer/0046.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-powder.jpg",
+   "size": 69414,
+   "sha256": "4432c36ebc4d91a87db872d58a9d5e10dcde8475c47475fde26c35722efa7df5",
+   "b64": ".github/asset-transfer/0047.b64"
+  },
+  {
+   "path": "public/images/alkora/ind-protective.jpg",
+   "size": 76311,
+   "sha256": "d9ac272c1ff5649bc4adc0b2649d72be0c85ee3d9ccb8850cf766920ff1ca8e5",
+   "b64": ".github/asset-transfer/0048.b64"
+  },
+  {
+   "path": "public/images/alkora/manufacturing.jpg",
+   "size": 191929,
+   "sha256": "ea5b2884375eef7839a7bce64c181b7b280be0be731a48c12c30606b59bc02fc",
+   "b64": ".github/asset-transfer/0049.b64"
+  },
+  {
+   "path": "public/images/alkora/quality-lab.jpg",
+   "size": 158648,
+   "sha256": "a90c5f9b78802be8e4ba46df5826bdde84228b229fc777ae6784de30230ba49b",
+   "b64": ".github/asset-transfer/0050.b64"
+  },
+  {
+   "path": "public/images/alkora/quality-packaging.jpg",
+   "size": 178589,
+   "sha256": "2123d6b9aad58125a9a19a827e4488b2dbb428231b7ad8bcccfff5f620a75b26",
+   "b64": ".github/asset-transfer/0051.b64"
+  },
+  {
+   "path": "public/images/alkora/quality-process.jpg",
+   "size": 209447,
+   "sha256": "f90f39739db960bc34c25eb55274135254a351e5d1c15472514de1e4856b8c45",
+   "b64": ".github/asset-transfer/0052.b64"
+  },
+  {
+   "path": "public/images/alkora/val-customer.jpg",
+   "size": 125702,
+   "sha256": "9d0c0a85615ca8935d64395f85f33d1630fb1eb4c093eae83999b4ecb2325825",
+   "b64": ".github/asset-transfer/0053.b64"
+  },
+  {
+   "path": "public/images/alkora/val-innovation.jpg",
+   "size": 163431,
+   "sha256": "2e30f5c0a7299bd44c52d30da676b6c2c77fd86f4dababd486c2c8364d8becd7",
+   "b64": ".github/asset-transfer/0054.b64"
+  },
+  {
+   "path": "public/images/alkora/val-integrity.jpg",
+   "size": 118446,
+   "sha256": "009963003ed22582d85fa74f99b3403c61e501ca2c19d1dd6b8a9ddab3d2bec3",
+   "b64": ".github/asset-transfer/0055.b64"
+  },
+  {
+   "path": "public/images/alkora/val-quality.jpg",
+   "size": 95308,
+   "sha256": "dca7cf8ed4066985a4fb96beaa42563908a92c9cb995e5673dce06a9f4fc387e",
+   "b64": ".github/asset-transfer/0056.b64"
+  },
+  {
+   "path": "public/images/alkora/why.jpg",
+   "size": 94288,
+   "sha256": "30d4cf2b47e5adf19a7cc1ee6dc2ce463de86fb0b347046f45b92695f2d10f88",
+   "b64": ".github/asset-transfer/0057.b64"
+  },
+  {
+   "path": "public/images/share/about.jpg",
+   "size": 165139,
+   "sha256": "87891682c47be03260cce476d2144ebcd842e26c1e0dc3d206070e8d1e6ccead",
+   "b64": ".github/asset-transfer/0058.b64"
+  },
+  {
+   "path": "public/images/share/adhesives-sealants.jpg",
+   "size": 111011,
+   "sha256": "e04a8d8e9c2ad9676c09185addf609b60d730740b919163d0e00aaaef5b62858",
+   "b64": ".github/asset-transfer/0059.b64"
+  },
+  {
+   "path": "public/images/share/ah-110.jpg",
+   "size": 196537,
+   "sha256": "24e9e2d2805ec18b173ef3fd232d0fb9c69e7cd44c1ab72d46fff46c4066e4a2",
+   "b64": ".github/asset-transfer/0060.b64"
+  },
+  {
+   "path": "public/images/share/ah-60.jpg",
+   "size": 80911,
+   "sha256": "19d1a164ef2f8147fa65ff6bb5e2476449e06c8356e56976efd6e6f85e16abe9",
+   "b64": ".github/asset-transfer/0061.b64"
+  },
+  {
+   "path": "public/images/share/ah-75.jpg",
+   "size": 124895,
+   "sha256": "12e7a6050e820a1131a5c6570768b2d6c790958106449b4036bbf52d57508ecb",
+   "b64": ".github/asset-transfer/0062.b64"
+  },
+  {
+   "path": "public/images/share/ah-90.jpg",
+   "size": 186582,
+   "sha256": "a126b54acd7fdb764f84e43c721d2f192b1e35eee21534fde98741f2024eab5f",
+   "b64": ".github/asset-transfer/0063.b64"
+  },
+  {
+   "path": "public/images/share/ak-240.jpg",
+   "size": 106935,
+   "sha256": "92c797a051c5eef71e96301e24651529ef3b1eeb2e61a0cb03ea52a0cf3ac776",
+   "b64": ".github/asset-transfer/0064.b64"
+  },
+  {
+   "path": "public/images/share/ak-320.jpg",
+   "size": 115805,
+   "sha256": "8a674eb096e6de9202811ef1e5baa4688dd0e5ab7f37f606c66876171b3490a7",
+   "b64": ".github/asset-transfer/0065.b64"
+  },
+  {
+   "path": "public/images/share/ak-410.jpg",
+   "size": 109963,
+   "sha256": "00719217f30a141dfac2cdefb11c6b714a8ecc49c72bb46080a74860b01524fa",
+   "b64": ".github/asset-transfer/0066.b64"
+  },
+  {
+   "path": "public/images/share/ak-515.jpg",
+   "size": 151324,
+   "sha256": "c5bda9feebe3d853ea6f639b077628789058c52b132116ccb34555b014a3ced1",
+   "b64": ".github/asset-transfer/0067.b64"
+  },
+  {
+   "path": "public/images/share/ak-620.jpg",
+   "size": 155901,
+   "sha256": "85d65791b61e70273cf9420faec8633b794bee0898cb6771da572ecdf05b8b8a",
+   "b64": ".github/asset-transfer/0068.b64"
+  },
+  {
+   "path": "public/images/share/ak-730.jpg",
+   "size": 126603,
+   "sha256": "7b8a1ce947057c2906f4d072577e8c39047f3714a6aa75e4c7efc89264bbe295",
+   "b64": ".github/asset-transfer/0069.b64"
+  },
+  {
+   "path": "public/images/share/alkyd-resins.jpg",
+   "size": 130023,
+   "sha256": "b6724d498748cf977d0cd22b285d53080dbfb751bae93d2e75d944b747784b6e",
+   "b64": ".github/asset-transfer/0070.b64"
+  },
+  {
+   "path": "public/images/share/amine-hardeners.jpg",
+   "size": 113491,
+   "sha256": "0f961fb1f23519bc2aef28384197684e455f6b0ddefab9cd29ec7af7b4dc358c",
+   "b64": ".github/asset-transfer/0071.b64"
+  },
+  {
+   "path": "public/images/share/applications.jpg",
+   "size": 143917,
+   "sha256": "782657bb5618a58a93c897c3ca39fe7ed6f41219d6d5a0bedb6aaf86b1165184",
+   "b64": ".github/asset-transfer/0072.b64"
+  },
+  {
+   "path": "public/images/share/automotive-primers-topcoats.jpg",
+   "size": 103598,
+   "sha256": "4c0eab42e5bbf91b001afa198149f24e616e3f591569fed1f4605254470dfabb",
+   "b64": ".github/asset-transfer/0073.b64"
+  },
+  {
+   "path": "public/images/share/automotive.jpg",
+   "size": 172776,
+   "sha256": "b8e4ba7cce325e0cc37333b54e46a90435e19d5c31a86f29566e3a9742781a11",
+   "b64": ".github/asset-transfer/0074.b64"
+  },
+  {
+   "path": "public/images/share/construction-chemicals.jpg",
+   "size": 144632,
+   "sha256": "c22be1046cf47e800e0eddf17d4457147323059e7cd37e439f880f3769b719a0",
+   "b64": ".github/asset-transfer/0075.b64"
+  },
+  {
+   "path": "public/images/share/contact.jpg",
+   "size": 136772,
+   "sha256": "fb59786e216849879754d1afba5f4a344a610bbff36ad6c454b32a164bf13856",
+   "b64": ".github/asset-transfer/0076.b64"
+  },
+  {
+   "path": "public/images/share/decorative-paints-enamels.jpg",
+   "size": 142644,
+   "sha256": "66174ed3ed58f2fd768b9db9c10f6900c3dc383e454f72662a26ce7ff948ceea",
+   "b64": ".github/asset-transfer/0077.b64"
+  },
+  {
+   "path": "public/images/share/enquiry-cart.jpg",
+   "size": 121058,
+   "sha256": "8eece7bb9f3593781d3673e4d6e1f9227a5d0bfda37f83415f938ade21d4e778",
+   "b64": ".github/asset-transfer/0078.b64"
+  },
+  {
+   "path": "public/images/share/ep-450.jpg",
+   "size": 129663,
+   "sha256": "2d9644a9747d434fd038cfab46dc5e059fe58b136c2962bda834b817144401fe",
+   "b64": ".github/asset-transfer/0079.b64"
+  },
+  {
+   "path": "public/images/share/ep-520.jpg",
+   "size": 110225,
+   "sha256": "49ebbb2a21a2646782fd76312d73649fe30f230da98a7714053afeaf2f661d34",
+   "b64": ".github/asset-transfer/0080.b64"
+  },
+  {
+   "path": "public/images/share/ep-610.jpg",
+   "size": 132861,
+   "sha256": "d4df05b73213ce576a2c2f419789f1dc9fb490cae2643799862e1e67901b5ac0",
+   "b64": ".github/asset-transfer/0081.b64"
+  },
+  {
+   "path": "public/images/share/ep-720.jpg",
+   "size": 96444,
+   "sha256": "2d9d504e3d13e19046c7c9d05e25c77078a6bd73a6a8d5b5024d348182b5a2d0",
+   "b64": ".github/asset-transfer/0082.b64"
+  },
+  {
+   "path": "public/images/share/ep-810.jpg",
+   "size": 121671,
+   "sha256": "9743f9c0521957b4d5a2b025e2d2d301586b42eb40d7644d0309a5c3f272a5ac",
+   "b64": ".github/asset-transfer/0083.b64"
+  },
+  {
+   "path": "public/images/share/epoxy-flooring.jpg",
+   "size": 144572,
+   "sha256": "bf0910ba0173949ec5501934032ae13dce60f485f5af34019cdf64d957803332",
+   "b64": ".github/asset-transfer/0084.b64"
+  },
+  {
+   "path": "public/images/share/epoxy-resins.jpg",
+   "size": 109009,
+   "sha256": "934d3764b32194b0d36ab1e6993b0adda41662b1f40343376de7d691f60e332a",
+   "b64": ".github/asset-transfer/0085.b64"
+  },
+  {
+   "path": "public/images/share/frp-composites.jpg",
+   "size": 105264,
+   "sha256": "a3013df4b20d2bf61ca641c8cab78ea74338ebf062c5b338a7196d7c09f90230",
+   "b64": ".github/asset-transfer/0086.b64"
+  },
+  {
+   "path": "public/images/share/home.jpg",
+   "size": 153469,
+   "sha256": "bf89e9b555643f8599e78405a77235c8eeadf9b6c74214ed8cb1e99789313de7",
+   "b64": ".github/asset-transfer/0087.b64"
+  },
+  {
+   "path": "public/images/share/industrial-metal-coatings.jpg",
+   "size": 165655,
+   "sha256": "8c6eefc895eee32d634045daac84debaaf1c013b87fede18e05e70f4b20b4858",
+   "b64": ".github/asset-transfer/0088.b64"
+  },
+  {
+   "path": "public/images/share/industries.jpg",
+   "size": 163744,
+   "sha256": "affe699779a5e3c192f5b5ef03ea92c5e94b6f82a3951940519516272236768b",
+   "b64": ".github/asset-transfer/0089.b64"
+  },
+  {
+   "path": "public/images/share/marine-protective-coatings.jpg",
+   "size": 149408,
+   "sha256": "577b861fa86e2ddc0b6c03f9623fd7cd9c8fff34c1044dd915c99705dfcfe50b",
+   "b64": ".github/asset-transfer/0090.b64"
+  },
+  {
+   "path": "public/images/share/marine-shipbuilding.jpg",
+   "size": 134269,
+   "sha256": "38b85ee7d6386ed678caffc3fd7a7232f9ca307487b331bb3f7b6a4c9fa61ea9",
+   "b64": ".github/asset-transfer/0091.b64"
+  },
+  {
+   "path": "public/images/share/paints-coatings.jpg",
+   "size": 135941,
+   "sha256": "0a585a598e9945e3a89b56fdb3f5583f89b1a5a87cc63ef6b8d81c9ccae565a3",
+   "b64": ".github/asset-transfer/0092.b64"
+  },
+  {
+   "path": "public/images/share/pe-120.jpg",
+   "size": 119091,
+   "sha256": "7ff68dec83d9a6321dd67c9838edd50554e6d236d6b7b1d0b848000e9dd32ee5",
+   "b64": ".github/asset-transfer/0093.b64"
+  },
+  {
+   "path": "public/images/share/pe-230.jpg",
+   "size": 100392,
+   "sha256": "122bccefb79e6074c2c12a277a46ad9a5d32ad72a38c345116033ead43157d8e",
+   "b64": ".github/asset-transfer/0094.b64"
+  },
+  {
+   "path": "public/images/share/pe-340.jpg",
+   "size": 138722,
+   "sha256": "8763a92b0bc45649d0e3df93bb033ab9216fa63c2d8139f9ee6eeea26df23de6",
+   "b64": ".github/asset-transfer/0095.b64"
+  },
+  {
+   "path": "public/images/share/pe-450.jpg",
+   "size": 193368,
+   "sha256": "1537f74b4b6a7f5ec6bb108fc0dc9537ca362fe8c7e08af64c0d7b51adcf6c23",
+   "b64": ".github/asset-transfer/0096.b64"
+  },
+  {
+   "path": "public/images/share/pe-560.jpg",
+   "size": 86450,
+   "sha256": "81916cae0f08b105ab069c03355c979586015c42f05e4a4fe7f7799b4b056f92",
+   "b64": ".github/asset-transfer/0097.b64"
+  },
+  {
+   "path": "public/images/share/polyester-resins.jpg",
+   "size": 145060,
+   "sha256": "f78bb6d154352455262a471bd72bf2324fbd957cc159b9d5140c0f0695df97d0",
+   "b64": ".github/asset-transfer/0098.b64"
+  },
+  {
+   "path": "public/images/share/powder-coating-applications.jpg",
+   "size": 172051,
+   "sha256": "ba211ec6ebf26a1a88cf72a5161e1e4e805f14b2905a7a359abeb66fd551af3e",
+   "b64": ".github/asset-transfer/0099.b64"
+  },
+  {
+   "path": "public/images/share/powder-coatings.jpg",
+   "size": 119012,
+   "sha256": "ca4e0bc46db895dee93a11bc8dc7b6d24abcacade1949fdf8a956b31461732ce",
+   "b64": ".github/asset-transfer/0100.b64"
+  },
+  {
+   "path": "public/images/share/products.jpg",
+   "size": 149324,
+   "sha256": "2f599751af2eca7cb99113ecd48182a8e872acd483d1263b5f228b92858af81b",
+   "b64": ".github/asset-transfer/0101.b64"
+  },
+  {
+   "path": "public/images/share/protective-coatings.jpg",
+   "size": 125356,
+   "sha256": "c97d5f61e4aadcb2372fb797378a423611d151bb75081bf5b31a7cd8814061dc",
+   "b64": ".github/asset-transfer/0102.b64"
+  },
+  {
+   "path": "public/images/share/quality-manufacturing.jpg",
+   "size": 144017,
+   "sha256": "8cb022102d2d8d13c71a0c6559f73cf0854928b2795036cf5fc96238ace5a446",
+   "b64": ".github/asset-transfer/0103.b64"
+  },
+  {
+   "path": "public/images/share/request-a-quote.jpg",
+   "size": 178980,
+   "sha256": "cf08acc111c0b7fdb861bac65f54c504e278b149d23dcc07699f02d5f4fcad44",
+   "b64": ".github/asset-transfer/0104.b64"
+  },
+  {
+   "path": "public/images/share/tank-pipeline-lining.jpg",
+   "size": 151798,
+   "sha256": "20111cf4d128d9efa4946945a9180b87cf943d5adfeaa7bd1a1a9a0bebc6abfa",
+   "b64": ".github/asset-transfer/0105.b64"
+  },
+  {
+   "path": "public/images/share/technical-resources.jpg",
+   "size": 118936,
+   "sha256": "a4b4bf25ddc00a33d5e14d1c6bb478a554888836009d051a169e618452e641d5",
+   "b64": ".github/asset-transfer/0106.b64"
+  },
+  {
+   "path": "public/images/share/thank-you.jpg",
+   "size": 103280,
+   "sha256": "523845c6e6f53baa26670d070d87f3791d4dea63e4ed72cacac8e7731137d8b5",
+   "b64": ".github/asset-transfer/0107.b64"
+  },
+  {
+   "path": "public/images/share/waterproofing-coatings.jpg",
+   "size": 132618,
+   "sha256": "a20ee31d72bccb0559fd69dff32438784008bad6e0e22b025f683f0591a1672b",
+   "b64": ".github/asset-transfer/0108.b64"
+  },
+  {
+   "path": "public/videos/alkora/hero-epoxy-coating.mp4",
+   "size": 1442638,
+   "sha256": "bb07fa6d2a9490c8aa74d30298f09ef7db5b937081c196ea83434d8163b2d93d",
+   "b64": ".github/asset-transfer/0109.b64"
+  },
+  {
+   "path": "public/videos/alkora/hero-pour.mp4",
+   "size": 1309432,
+   "sha256": "6f0e83d02722de5f3424b70aa25e09151127168102c645a78fe602e205cfcf1f",
+   "b64": ".github/asset-transfer/0110.b64"
+  },
+  {
+   "path": "public/videos/alkora/hero-quality-lab.mp4",
+   "size": 719342,
+   "sha256": "9759bf23536cf904c5e013791e4d7ad3cd65face97150770dab91c6084e9f534",
+   "b64": ".github/asset-transfer/0111.b64"
+  },
+  {
+   "path": "public/videos/alkora/lab.mp4",
+   "size": 789955,
+   "sha256": "da37d252f24e6494005145abdac7f46e88cc43cd27d52138cca9ff166058a643",
+   "b64": ".github/asset-transfer/0112.b64"
+  },
+  {
+   "path": "public/videos/alkora/plant-tanks.mp4",
+   "size": 991088,
+   "sha256": "18be9bd5b197b1df4f8a2b22a972548f63b006dd207bb4a0a8246b90e727da23",
+   "b64": ".github/asset-transfer/0113.b64"
+  }
+ ]
+}
