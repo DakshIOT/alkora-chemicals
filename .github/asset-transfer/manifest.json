@@ -1,0 +1,34 @@
+{
+ "files": [
+  {
+   "b64": ".github/asset-transfer/assets/hero-products.jpg.b64",
+   "path": "assets/hero-products.jpg",
+   "size": 434838,
+   "sha256": "9754007532f6e74dae43a7ec81d7c853c9b32f957c6befeab31ca2a682d8fbfa"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-industries.jpg.b64",
+   "path": "assets/hero-industries.jpg",
+   "size": 554920,
+   "sha256": "8b8c72d2479a7609258affe87105bc51fe127e6e84bec59c416bd534a0c73088"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-applications.jpg.b64",
+   "path": "assets/hero-applications.jpg",
+   "size": 507088,
+   "sha256": "d28e9bad6d43fb43161d9f1fd997f12ad282b495123fcf6fbe2da6d4b873b403"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-quote.jpg.b64",
+   "path": "assets/hero-quote.jpg",
+   "size": 353630,
+   "sha256": "31e381ae5be3d6c1b165473e18c84aedd003c975a20058ba8f27117e33c76387"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-contact.jpg.b64",
+   "path": "assets/hero-contact.jpg",
+   "size": 448470,
+   "sha256": "3a6d6d0ed8036ee1f9d23ae1e9a10e59e21b1d28fd4775a4dcba57814475d649"
+  }
+ ]
+}

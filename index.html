@@ -1015,7 +1015,7 @@ function heroChip(c){
  return '<a class="hero-chip" href="'+c[2]+'"'+(c[3]?' onclick="'+c[3]+'"':"")+">"+icon(c[1])+"<span>"+esc(c[0])+"</span></a>";
 }
 function hero(o){
- return '<div class="hero"><div class="hero-media"><img src="'+o.img+'" alt="'+esc(o.alt||o.title)+'">'+
+ return '<div class="hero"><div class="hero-media"><img src="'+o.img+'" alt="'+esc(o.alt||o.title)+'" fetchpriority="high" decoding="async"'+(o.pos?' style="object-position:'+o.pos+'"':"")+'>'+
  (o.video?'<video muted loop playsinline preload="metadata" poster="'+o.img+'" data-ambient><source src="'+o.video+'" type="video/mp4"></video>':"")+
  '<div class="hero-scrim"></div></div><div class="hero-inner"><div class="hero-copy">'+
  '<span class="eyebrow orange">'+esc(o.eyebrow)+"</span><h1>"+o.title+"</h1><p>"+esc(o.sub)+"</p>"+
@@ -1462,7 +1462,7 @@ function pageProducts(){
  var pills=[["all","All Grades"]].concat(Object.keys(CATS).map(function(k){return [k,CATS[k].name]}));
  return hero({eyebrow:"Our Products · Alkora Chemicals",title:'Specialised Resin Solutions for <span class="accent">Every Industry</span>',
   sub:"Explore our range of industrial resins and curing systems, developed to address different manufacturing and application requirements. Add grades to your enquiry cart and request a quotation — no obligation.",
-  img:"assets/hero-products.jpg",alt:"Alkora Chemicals resin drums and IBCs ready for dispatch",
+  img:"assets/hero-products.jpg",pos:"62% 55%",alt:"Alkora Chemicals resin drums and IBCs ready for dispatch",
   cta:'<a class="btn btn-orange" href="#/enquiry">'+icon("cart")+'View Enquiry Cart</a><button class="btn btn-ghost" onclick="openQuote()">'+icon("doc")+"Request a Quote</button>",
   chips:[["20 Grades","layers","#/products"],["4 Resin Families","grid","#/products"],["TDS / SDS on Request","doc","#/technical"]]})+
  '<section><div class="wrap">'+crumbs([["Home","home"],["Products"]])+
@@ -1533,7 +1533,7 @@ function pageProduct(id){
 function pageIndustries(){
  return hero({eyebrow:"Industries We Serve",title:'Supporting Industries Through <span class="accent">Advanced Resin Solutions</span>',
   sub:"Our resin portfolio serves diverse industrial sectors, providing suitable materials for different manufacturing processes and application requirements.",
-  img:"assets/hero-industries.jpg",alt:"Paint and coatings manufacturing plant served by Alkora Chemicals resins",
+  img:"assets/hero-industries.jpg",pos:"62% 50%",alt:"Paint and coatings manufacturing plant served by Alkora Chemicals resins",
   cta:'<a class="btn btn-orange" href="#/products">Explore Products '+icon("arrow")+'</a><button class="btn btn-ghost" onclick="openQuote()">Request a Quote</button>'})+
  '<section><div class="wrap">'+crumbs([["Home","home"],["Industries"]])+
  secHead("Eight Sectors","Resins Matched to Your Industry","Select an industry to browse suitable grades, or talk to our technical team for a recommendation.")+
@@ -1548,7 +1548,7 @@ function pageIndustries(){
 function pageApplications(){
  return hero({eyebrow:"Applications",title:'Engineered for Diverse <span class="accent">Industrial Applications</span>',
   sub:"Our products support a wide range of applications across industrial coatings, surface protection, flooring, bonding and composite manufacturing.",
-  img:"assets/hero-applications.jpg",alt:"Protective coating application on industrial plant using Alkora resins",
+  img:"assets/hero-applications.jpg",pos:"55% 50%",alt:"Protective coating application on industrial plant using Alkora resins",
   cta:'<a class="btn btn-orange" href="#/products">Find Your Grade '+icon("arrow")+'</a><button class="btn btn-ghost" onclick="openQuote()">Request a Quote</button>'})+
  '<section><div class="wrap">'+crumbs([["Home","home"],["Applications"]])+
  secHead("Key Applications","Where Alkora Resins Perform","Every grade page lists its recommended applications, specifications and packaging.")+
@@ -1660,7 +1660,7 @@ function prefillQuote(id){var g=grade(id);quotePrefill=g?g.code+" "+g.name:""}
 function pageQuote(){
  return hero({eyebrow:"Request a Quote",title:'Tell Us Your <span class="accent">Resin Requirements</span>',
   sub:"Looking for the right resin solution for your manufacturing process? Share your product selection, required quantity and application details with our team.",
-  img:"assets/hero-quote.jpg",alt:"Alkora Chemicals resin drums checked for dispatch — request a quotation",
+  img:"assets/hero-quote.jpg",pos:"50% 50%",alt:"Alkora Chemicals resin drums checked for dispatch — request a quotation",
   cta:'<a class="btn btn-orange" href="#/enquiry">'+icon("cart")+'Use Enquiry Cart</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="'+waLink("Hello Alkora Chemicals, I would like a quotation for your resins.")+'">'+icon("wa")+"WhatsApp Us</a>"})+
  '<section><div class="wrap">'+crumbs([["Home","home"],["Request a Quote"]])+stepsHtml(1)+
  '<div class="enq-layout"><form class="panel rv" novalidate onsubmit="submitEnquiry(event,\'quote\')"><span class="eyebrow">Quotation Request</span>'+
@@ -1688,7 +1688,7 @@ function pageContact(){
  ["pin","Visit / Write To",ADDRESS]];
  return hero({eyebrow:"Contact Us",title:'Let\'s Connect and Build <span class="accent">Stronger Partnerships</span>',
   sub:"Whether you are looking for Alkyd Resins, Epoxy Resins, Polyester Resins or Amine Hardeners, we welcome your business enquiries.",
-  img:"assets/hero-contact.jpg",alt:"Alkora Chemicals resin plant and office in India — contact us",
+  img:"assets/hero-contact.jpg",pos:"65% 50%",alt:"Alkora Chemicals resin plant and office in India — contact us",
   cta:'<a class="btn btn-orange" href="tel:+918975090043">'+icon("phone")+"Call "+PHONE+'</a><a class="btn btn-ghost" target="_blank" rel="noopener" href="'+waLink("Hello Alkora Chemicals, I have a business enquiry.")+'">'+icon("wa")+"WhatsApp Us</a>"})+
  '<section><div class="wrap">'+crumbs([["Home","home"],["Contact"]])+
  '<div class="contact-cards" style="margin-bottom:26px">'+cards.map(function(c,i){
