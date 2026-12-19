@@ -8,9 +8,9 @@ import { useCart } from "./cart-context";
 import { useWishlist } from "./enhancements";
 import { QuoteButton } from "./quote-modal";
 import { asset } from "@/lib/base";
-const NAV=[["/","Home"],["/about","About"],["/products","Products"],["/industries","Industries"],["/applications","Applications"],["/quality-manufacturing","Quality"],["/technical-resources","Technical Resources"],["/contact","Contact"]] as const;
+const NAV=[["/","Home"],["/about","About"],["/products","Products"],["/industries","Industries"],["/applications","Applications"],["/quality-manufacturing","Quality"],["/technical-resources","Technical"],["/contact","Contact"]] as const;
 export function Logo(){return <span className="logo alk-logo" aria-label="Alkora Chemicals">
- <svg viewBox="0 0 34 22" className="logo-mark" aria-hidden="true"><path d="M2 20 L14 2 L20 2 L10 20 Z" fill="#d97a1f"/><path d="M14 20 L26 2 L32 2 L22 20 Z" fill="#2e4a2f"/></svg>
+ <span className="logo-badge" aria-hidden="true">A</span>
  <span>ALKORA<small>CHEMICALS</small></span></span>;}
 export default function Header(){
  const pathname=usePathname(),router=useRouter(),{count}=useCart(),{count:wish}=useWishlist();
@@ -40,7 +40,7 @@ export default function Header(){
     <Link href="/enquiry-cart" className="icon-btn cart-btn" aria-label={`Enquiry cart, ${count} items`}>
      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.5a1 1 0 0 0 1 .5h8.9a1 1 0 0 0 1-.8L20.5 7H6"/></svg>
      {count>0&&<span className={`cart-badge${pop?" cart-badge--pop":""}`}>{count}</span>}</Link>
-    <QuoteButton className="btn btn--olive btn--sm header-quote">Request a Quote →</QuoteButton>
+    <QuoteButton className="btn btn--orange btn--sm header-quote">Request a Quote →</QuoteButton>
     <button type="button" className="icon-btn burger" aria-label={open?"Close menu":"Open menu"} aria-expanded={open} aria-controls="mobile-drawer" onClick={()=>setOpen(v=>!v)}><span className={`burger-lines${open?" burger-lines--open":""}`}/></button>
    </div></div>
   {searchOpen&&<div className="container search-wrap" ref={searchRef}>
@@ -68,7 +68,7 @@ export default function Header(){
    <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent("Hello Alkora Chemicals, I would like to enquire about your resins.")}`} target="_blank" rel="noreferrer" className="alk-mobile-wa">
     <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 1.9 6.6L4 29l7.7-2c1.3.7 2.8 1.1 4.3 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3Zm5.9 16.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>WhatsApp</a>
    <QuoteButton className="alk-mobile-quote" ariaLabel="Request a quote"><span aria-hidden="true">✎</span>Quote</QuoteButton>
-   <Link href="/enquiry-cart"><span aria-hidden="true">🛒</span>Enquiry{count>0?` (${count})`:""}</Link>
+   <Link href="/enquiry-cart" className="alk-mobile-enquiry"><span aria-hidden="true">🛒</span>Enquiry{count>0?` (${count})`:""}</Link>
   </nav>
  </header>;
 }

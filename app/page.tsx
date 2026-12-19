@@ -12,14 +12,15 @@ export const metadata=seo({title:"Alkora Chemicals — Alkyd, Epoxy & Polyester 
  description:"ALKORA CHEMICALS offers specialised resin solutions for diverse industrial requirements — Alkyd Resins, Epoxy Resins, Polyester Resins and Amine Hardeners for paints, coatings, construction, automotive, marine and composite industries. Request a quote.",
  path:"/",share:"/images/share/home.jpg",keywords:["Alkora Chemicals","resin manufacturer India","alkyd resin","epoxy resin","polyester resin","amine hardener","industrial resin supplier Gujarat"]});
 export default function Home(){
- const featured=[grades[0],grades[6],grades[11],grades[16],grades[2],grades[13]];
+ const featured=[grades[0],grades[6],grades[11],grades[16]];
  return <>
  <HeroSlider/>
  <TrustBar items={[
-  {icon:"◆",title:"20+ Resin Grades",sub:"Alkyd · Epoxy · Polyester · Hardeners"},
-  {icon:"⬢",title:"Technical Support",sub:"Grade selection & formulation help"},
-  {icon:"▦",title:"Bulk Packaging",sub:"Drums, IBC & custom options"},
-  {icon:"◎",title:"Pan-India Supply",sub:"Domestic & export markets"}]}/>
+  {icon:"⬢",title:"Quality-First Manufacturing",sub:"Raw-material inspection to finished-product testing"},
+  {icon:"◆",title:"20 Resin Grades",sub:"Alkyd, Epoxy, Polyester & Amine Hardeners"},
+  {icon:"◎",title:"Technical Support",sub:"Grade selection & formulation guidance"},
+  {icon:"▦",title:"Pan-India Supply",sub:"Drums, IBCs & bags dispatched across India"}]}/>
+ <Marquee items={["Alkyd Resins","Epoxy Resins","Polyester Resins","Amine Hardeners","Request a Quote","Technical Support"]}/>
  <section className="container home-intro" data-reveal>
   <div>
    <p className="eyebrow">Alkora Chemicals</p>
@@ -36,20 +37,19 @@ export default function Home(){
    link={{href:"/products",label:"View all products"}}/>
   <CategoryGrid home/>
  </section>
- <Marquee items={["Alkyd Resins","Epoxy Resins","Polyester Resins","Amine Hardeners","Request a Quote","Technical Support"]}/>
  <section className="container section">
-  <SectionHead eyebrow="Featured Grades" title="Grades Ready for Your Enquiry"
+  <SectionHead eyebrow="Featured Grades" title="Grades Our Customers Enquire About Most"
    sub="Add grades to your enquiry cart with quantity and packaging — our team responds with product information and a commercial quotation."
    link={{href:"/products",label:"Browse all 20 grades"}}/>
-  <div className="grid-3 shop-grid featured-grades">{featured.map((g,i)=><ProductCard key={g.slug} grade={g} delay={i%3*60}/>)}</div>
+  <div className="grid-4 featured-grades">{featured.map((g,i)=><ProductCard key={g.slug} grade={g} delay={i%3*60}/>)}</div>
   <RecentlyViewedStrip/>
  </section>
  <section className="container section"><WhyBand/></section>
  <section className="container section">
-  <SectionHead eyebrow="Industries We Serve" title="Trusted Across Industries"
+  <SectionHead eyebrow="Industries We Serve" title="Supporting Industries Through Advanced Resin Solutions"
    sub="Our resin portfolio serves diverse industrial sectors, providing suitable materials for different manufacturing processes and application requirements."
    link={{href:"/industries",label:"All industries"}}/>
-  <div className="grid-4 home-topic-grid">{industries.map(t=><Link key={t.slug} href={`/industries#${t.slug}`} className="industry-card" data-reveal>
+  <div className="grid-4 home-topic-grid">{industries.slice(0,4).map(t=><Link key={t.slug} href={`/industries#${t.slug}`} className="industry-card" data-reveal>
    <Image src={asset(t.image)} alt={`${t.name} resin solutions by Alkora Chemicals`} width={700} height={520}/><span className="industry-card-body"><strong>{t.name}</strong><span className="industry-card-text">{t.blurb}</span><em>Explore →</em></span></Link>)}</div>
  </section>
  <section className="container section">

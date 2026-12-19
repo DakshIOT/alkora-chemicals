@@ -43,9 +43,9 @@ type Slide = {
 
 const SLIDES: Slide[] = [
   {
-    eyebrow: "Alkora Chemicals",
-    titleLines: ["Advanced Resin", "Solutions for", "Industrial Applications"],
-    sub: "Alkyd, epoxy and polyester resins, plus amine hardeners, for paints, coatings, construction, automotive, marine and composite manufacturers across India.",
+    eyebrow: "Alkora Chemicals · Resin Manufacturer, India",
+    titleLines: ["Advanced Resin Solutions for", "Industrial Applications"],
+    sub: "Alkyd, Epoxy and Polyester Resins with Amine Hardeners for paints, coatings, construction and marine.",
     chips: [
       { label: "Alkyd Resins", href: "/products/alkyd-resins" },
       { label: "Epoxy Resins", href: "/products/epoxy-resins" },
@@ -57,9 +57,9 @@ const SLIDES: Slide[] = [
     imageAlt: "Amber resin pouring into a steel vessel at Alkora Chemicals",
   },
   {
-    eyebrow: "Product Performance",
-    titleLines: ["Resins That", "Perform in", "Every Batch"],
-    sub: "Twenty specialised grades engineered for consistent viscosity, reliable curing and dependable finish across demanding industrial coating and composite applications.",
+    eyebrow: "Alkyd · Epoxy · Polyester · Amine Hardeners",
+    titleLines: ["Built for Coatings,", "Flooring & Composites"],
+    sub: "Twenty grades for adhesion, chemical resistance, gloss and durability in protective and industrial systems.",
     chips: [
       { label: "Epoxy Flooring", href: "/applications#epoxy-flooring" },
       { label: "Protective Coatings", href: "/industries#protective-coatings" },
@@ -72,8 +72,8 @@ const SLIDES: Slide[] = [
   },
   {
     eyebrow: "Quality & Technical Support",
-    titleLines: ["Technical Support", "From Selection", "to Scale"],
-    sub: "From raw-material inspection to finished-product testing, our team helps you choose, formulate and scale with confidence at every stage.",
+    titleLines: ["Tested Batches.", "Expert Guidance."],
+    sub: "Batch-wise lab testing, TDS / SDS support and grade-selection help — share your application, get quoted.",
     chips: [
       { label: "Quality Testing", href: "/quality-manufacturing" },
       { label: "Formulation Help", href: "/technical-resources" },
@@ -338,7 +338,7 @@ export default function HeroSlider() {
                 <TitleTag className="hero-title hs-title">
                   {slide.titleLines.map((line, li) => (
                     <span className="hs-mask" key={line}>
-                      <span style={{ transitionDelay: `${li * 90}ms` }}>{line}</span>
+                      <span className={li === slide.titleLines.length - 1 ? "accent" : undefined} style={{ transitionDelay: `${li * 90}ms` }}>{line}</span>
                     </span>
                   ))}
                 </TitleTag>
@@ -371,6 +371,17 @@ export default function HeroSlider() {
             Request a Quote
           </QuoteButton>
         </div>
+
+        <ul className="hs-mobile-chips" aria-label="Explore related topics">
+          {SLIDES[active].chips.map((chip) => (
+            <li key={chip.label}>
+              <Link href={chip.href} className="hs-chip">
+                <span className="hs-chip-dot" aria-hidden="true" />
+                {chip.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
 
         <div className="hs-controls">
           <div className="hs-dots" role="tablist" aria-label="Choose slide">
