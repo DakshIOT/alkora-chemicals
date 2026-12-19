@@ -1,0 +1,772 @@
+{
+ "files": [
+  {
+   "b64": ".github/asset-transfer/assets/alkora/adhesive.jpg.b64",
+   "path": "assets/alkora/adhesive.jpg",
+   "size": 283525,
+   "sha256": "d71d0745faa8bda2fd48acd1a1180747242e73ba60176898fcfbd9af3d8f349f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-110.jpg.b64",
+   "path": "assets/alkora/ah-110.jpg",
+   "size": 64478,
+   "sha256": "2da5f84b6af516e6d34298649cae3101e1b37f778331954efcd49ba95e26ce08"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-60.jpg.b64",
+   "path": "assets/alkora/ah-60.jpg",
+   "size": 148849,
+   "sha256": "b9ee828f3fc07bb7854dc3f844233d447fd7c4876a394d971c2fe5f0f807ad57"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-75.jpg.b64",
+   "path": "assets/alkora/ah-75.jpg",
+   "size": 122873,
+   "sha256": "487b909120f6d2dd139c6e072cd3f9c2eed91942f1cb560b3f8583e1545c73dd"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ah-90.jpg.b64",
+   "path": "assets/alkora/ah-90.jpg",
+   "size": 40576,
+   "sha256": "80076f1ccac4d96e72a21d98328e2e13c50e3cf34d4547d9ba22f10027ef4325"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-240.jpg.b64",
+   "path": "assets/alkora/ak-240.jpg",
+   "size": 138883,
+   "sha256": "a141b9697d0e4a7eab5031bde03c26af917326f224fe862673924bbaa92eb201"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-320.jpg.b64",
+   "path": "assets/alkora/ak-320.jpg",
+   "size": 107414,
+   "sha256": "7a38ff5081473ab2dcbf70afb20ed36521994be2712f973f03cf263be2d9b638"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-410.jpg.b64",
+   "path": "assets/alkora/ak-410.jpg",
+   "size": 146380,
+   "sha256": "a69b39a7dc763e1945650bbbf6f4206af9e58017911857d33aabaf0b467d89e3"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-515.jpg.b64",
+   "path": "assets/alkora/ak-515.jpg",
+   "size": 71703,
+   "sha256": "cad920810d1f5b7da4d0677db1c87d612268207a43e9c8bf40c8b3d7ad21c635"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-620.jpg.b64",
+   "path": "assets/alkora/ak-620.jpg",
+   "size": 185149,
+   "sha256": "463531a24c7aa2e2700293c8dbdaa9262bddc9dfc387425325b6676e2be13277"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ak-730.jpg.b64",
+   "path": "assets/alkora/ak-730.jpg",
+   "size": 136178,
+   "sha256": "4271c01ca50a8c17a1b04592f09232942b62140f01880f2601bf090ea4f74747"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-450.jpg.b64",
+   "path": "assets/alkora/ep-450.jpg",
+   "size": 104470,
+   "sha256": "de7bfdbf7f178ee31043cbd0b109767c8d6a4121174800774c74bee445dfc600"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-520.jpg.b64",
+   "path": "assets/alkora/ep-520.jpg",
+   "size": 149236,
+   "sha256": "f7431992cd388a7e49eacdf972b35b57aaab3b7910e054aa622728c156b32609"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-610.jpg.b64",
+   "path": "assets/alkora/ep-610.jpg",
+   "size": 132641,
+   "sha256": "04027e2463e7eb148c239213eb4b28d25ec4c430692a54e1879b73b5ca798929"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-720.jpg.b64",
+   "path": "assets/alkora/ep-720.jpg",
+   "size": 121207,
+   "sha256": "7cbb5b41f4b8ade8ca37f594d2236c665b639f28228974ee749b962d0b190bd1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/ep-810.jpg.b64",
+   "path": "assets/alkora/ep-810.jpg",
+   "size": 78412,
+   "sha256": "bd09501c49a195a5bbb0476929ed54358ebdccacf6a2a2b6261a71248e4334d6"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/marine.jpg.b64",
+   "path": "assets/alkora/marine.jpg",
+   "size": 571127,
+   "sha256": "1b060e9a846739d38ac52d4d2a61587b3d8efecfd0d65609bf71930feffa93d8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-120.jpg.b64",
+   "path": "assets/alkora/pe-120.jpg",
+   "size": 112055,
+   "sha256": "64b0a717cab8d0410bc881651aac952e02db71b86d2792b57ca30b660dd9b3cc"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-230.jpg.b64",
+   "path": "assets/alkora/pe-230.jpg",
+   "size": 144624,
+   "sha256": "4594e192fee07b8da512a5232e7a84466caeb06263c4c87e980cf70561775753"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-340.jpg.b64",
+   "path": "assets/alkora/pe-340.jpg",
+   "size": 90840,
+   "sha256": "0efeb4957943026e6360be2658396f303ffaa3cf0216cd227859ff3f235ed908"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-450.jpg.b64",
+   "path": "assets/alkora/pe-450.jpg",
+   "size": 103172,
+   "sha256": "5c83e14d077f56ce0c8940feeeb627be81421b01297eee3e5185bf51bea764d1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/pe-560.jpg.b64",
+   "path": "assets/alkora/pe-560.jpg",
+   "size": 154995,
+   "sha256": "266e531fc0061234d4cafa0ba550230dc2d2344994dda356fc4068d83eec1533"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/powder.jpg.b64",
+   "path": "assets/alkora/powder.jpg",
+   "size": 367333,
+   "sha256": "fe2fa7041aaa6ced62231953b4d3f368428621c26710e147e478d44d8dc4487d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/about.jpg.b64",
+   "path": "assets/alkora/share/about.jpg",
+   "size": 119550,
+   "sha256": "a0f89acd7203348579f0bc75955e01ca2e4c0051062a5c6a6f180e449b470c0a"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ah-110.jpg.b64",
+   "path": "assets/alkora/share/ah-110.jpg",
+   "size": 81797,
+   "sha256": "159702b42827f1c17b7d0ff4cafe71a671b07eb3313c83d5e4e5fadadeeb10ee"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ah-60.jpg.b64",
+   "path": "assets/alkora/share/ah-60.jpg",
+   "size": 169965,
+   "sha256": "a892c64c79e94b568a041262aaffdfd1f5cb179f70e9932f1c5e4b9a8c466a3e"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ah-75.jpg.b64",
+   "path": "assets/alkora/share/ah-75.jpg",
+   "size": 127856,
+   "sha256": "9f96a6b63be7e4b2d717eb5c79163ea307b16755f7e01ef0114feab9d2a25930"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ah-90.jpg.b64",
+   "path": "assets/alkora/share/ah-90.jpg",
+   "size": 68968,
+   "sha256": "a0ba4ea9a5bfe374609c8cac108e99604f7eb2ca49ef6db49a0b2755c6a162fd"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-240.jpg.b64",
+   "path": "assets/alkora/share/ak-240.jpg",
+   "size": 159913,
+   "sha256": "fd96bc9963fa899d108981b8fa4bcccad38e764f5e7f7e8c65c8a4c37e5a2368"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-320.jpg.b64",
+   "path": "assets/alkora/share/ak-320.jpg",
+   "size": 131611,
+   "sha256": "a8e1f33c8f84c02c4d09de9c5607bb2cde97b3b7ca653790f2ca786bc71037f1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-410.jpg.b64",
+   "path": "assets/alkora/share/ak-410.jpg",
+   "size": 163857,
+   "sha256": "204d6bef2559651c32199f160cfadd18dda5cc535d7121f664242e5c507243cf"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-515.jpg.b64",
+   "path": "assets/alkora/share/ak-515.jpg",
+   "size": 94904,
+   "sha256": "af66c18317e2cde23c5263f3417a1d400a49d9634d5ecdf752b2b0e19fef1270"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-620.jpg.b64",
+   "path": "assets/alkora/share/ak-620.jpg",
+   "size": 213930,
+   "sha256": "4511b34f2c52e55207684ea03933c27c95b55b908fae397aa86ab2576db98f4b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ak-730.jpg.b64",
+   "path": "assets/alkora/share/ak-730.jpg",
+   "size": 157799,
+   "sha256": "661f1d1e60ff1c7554e65757a70f7f84349dc083a65778a84aed5e801f7bad6b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/applications.jpg.b64",
+   "path": "assets/alkora/share/applications.jpg",
+   "size": 152008,
+   "sha256": "632d6bbdbd212118f1fb5a772d76f7b0e33bfe44a47801e75ce053302286f354"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/cat-alkyd.jpg.b64",
+   "path": "assets/alkora/share/cat-alkyd.jpg",
+   "size": 124272,
+   "sha256": "a4149aa02de6020c9bfc5c326086c0028c8b90b7d54d866c0916684bec8ae120"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/cat-amine.jpg.b64",
+   "path": "assets/alkora/share/cat-amine.jpg",
+   "size": 107288,
+   "sha256": "4c998946cb41d3f5abb172db78ea23b98c4452b479079876f2d90100910417d7"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/cat-epoxy.jpg.b64",
+   "path": "assets/alkora/share/cat-epoxy.jpg",
+   "size": 128820,
+   "sha256": "b8708a54c57b26a4ac914e9507d46be74269a544f4c71829273781ecbeb4647f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/cat-polyester.jpg.b64",
+   "path": "assets/alkora/share/cat-polyester.jpg",
+   "size": 133722,
+   "sha256": "8786d7de0f99c9daa50be4bb1927c4187f92aec612c6b159bd6415c97e391dd9"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/contact.jpg.b64",
+   "path": "assets/alkora/share/contact.jpg",
+   "size": 154129,
+   "sha256": "614ceeb5afa3ddf4a8d6e5045eeeade0adbaf1b52818049e04ecfaddcfc0a075"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/enquiry.jpg.b64",
+   "path": "assets/alkora/share/enquiry.jpg",
+   "size": 170954,
+   "sha256": "3eae6c3fcbe5bc9ca1e46aa4b1e0c4845c731ec8715521f91b4f179167829a29"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ep-450.jpg.b64",
+   "path": "assets/alkora/share/ep-450.jpg",
+   "size": 129378,
+   "sha256": "09caddcd36a4cda3e25e526a621d821684d6ac12feb46c747a12b155c9832aaa"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ep-520.jpg.b64",
+   "path": "assets/alkora/share/ep-520.jpg",
+   "size": 167756,
+   "sha256": "b12bfafb4e21ec3c68a78568086f8dcb74a2eefa4ee4f3375bc2878d2c32ccfc"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ep-610.jpg.b64",
+   "path": "assets/alkora/share/ep-610.jpg",
+   "size": 147930,
+   "sha256": "ffe8fe474922445f0b66f2076b16fdeccbb258b202e42fe359ff6b1b4854ffc2"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ep-720.jpg.b64",
+   "path": "assets/alkora/share/ep-720.jpg",
+   "size": 120116,
+   "sha256": "6d82cd732e82954e1cd838306c0cd7a4c65ec5371288a0a972f22f0256eb835c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/ep-810.jpg.b64",
+   "path": "assets/alkora/share/ep-810.jpg",
+   "size": 101677,
+   "sha256": "93e9fa9038ff9436fc77abe4f06074b73ca61173e217443479beb42630bfe14b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/home.jpg.b64",
+   "path": "assets/alkora/share/home.jpg",
+   "size": 137654,
+   "sha256": "54c70471665bfb0e5153a5e683d2ed05934594846144316eb4bad6dd297df292"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/industries.jpg.b64",
+   "path": "assets/alkora/share/industries.jpg",
+   "size": 175454,
+   "sha256": "eab4aed0e9c4f86df932f706f68d1c3856cc4f9b015ea323b3b0923e15da6655"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/pe-120.jpg.b64",
+   "path": "assets/alkora/share/pe-120.jpg",
+   "size": 123045,
+   "sha256": "81f0542e3af7b93859bcdc27e7aca51acf6a28f3b848fe5e804e5f43348d940c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/pe-230.jpg.b64",
+   "path": "assets/alkora/share/pe-230.jpg",
+   "size": 167792,
+   "sha256": "9bd378eb77298abcca3fda6a25dc5b0344baa1bf3f3c57bc3713c4b84538128e"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/pe-340.jpg.b64",
+   "path": "assets/alkora/share/pe-340.jpg",
+   "size": 116998,
+   "sha256": "169fdaf2f7ee1fd7454dbc34e2699ba9ae4d33cefa71c81e0284cc1dcf34d68c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/pe-450.jpg.b64",
+   "path": "assets/alkora/share/pe-450.jpg",
+   "size": 122294,
+   "sha256": "358d6d2f460d19455a12a283f84c995eaf48224f35777a8d109c36f19b9fd2cd"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/pe-560.jpg.b64",
+   "path": "assets/alkora/share/pe-560.jpg",
+   "size": 165647,
+   "sha256": "14df0d7105ec57ba6e65fff7c7c0e0c20983976121fee43d326b939eed9da790"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/products.jpg.b64",
+   "path": "assets/alkora/share/products.jpg",
+   "size": 167340,
+   "sha256": "dd20c342853dad337a230f90897da6d739fa6bd5cdd70f401aeaf4e48b400861"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/quality.jpg.b64",
+   "path": "assets/alkora/share/quality.jpg",
+   "size": 159775,
+   "sha256": "7318e5185cb213ff2e7568e2c584d1e558e25b8a6c43165cd34f2daa19a4a70c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/quote.jpg.b64",
+   "path": "assets/alkora/share/quote.jpg",
+   "size": 125771,
+   "sha256": "4e0db6ce63aa280a123a927fff815f2f54efcaaae2acba180c7f6b2e68d8d42b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/technical.jpg.b64",
+   "path": "assets/alkora/share/technical.jpg",
+   "size": 109089,
+   "sha256": "29689cb3386c2de54d31f0a8d08b028778e792b5d3e8a54d3231e47235d563f2"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/share/thanks.jpg.b64",
+   "path": "assets/alkora/share/thanks.jpg",
+   "size": 100049,
+   "sha256": "a26c252dbf49934bd267c47ab864b697d2a48c467f7424d1992bb567dc8b8de0"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/alkora/waterproof.jpg.b64",
+   "path": "assets/alkora/waterproof.jpg",
+   "size": 469855,
+   "sha256": "104d4c59bdb04b78b834d92a34e707fff0104eb9c9bd27e79009d216f507cd61"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-auto-spray.jpg.b64",
+   "path": "assets/app-auto-spray.jpg",
+   "size": 76370,
+   "sha256": "e471fb2c6f3aa834abb8a1cda79210d59b33c315efbc25d96caff4e79c2be6f5"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-automotive.jpg.b64",
+   "path": "assets/app-automotive.jpg",
+   "size": 62717,
+   "sha256": "bfe935cb811d9eb71b347f36ab76ac1af959688a8cd4921d4f442b2c0ba95df9"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-construction.jpg.b64",
+   "path": "assets/app-construction.jpg",
+   "size": 120847,
+   "sha256": "b8eecb723dedf066919a0bf604a60ef6b5a849ed66ebd9d075af2b2f87e88dce"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-decorative.jpg.b64",
+   "path": "assets/app-decorative.jpg",
+   "size": 67027,
+   "sha256": "a0e187fc8a6dc808ca33e2e608700fcf80f758643039863fd6f88469fc91244c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-flooring.jpg.b64",
+   "path": "assets/app-flooring.jpg",
+   "size": 99201,
+   "sha256": "1d82a919836ac99d674ed6583ea7675cc4c182f8ab05d677cee87fdbaa3c8c5a"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-industrial.jpg.b64",
+   "path": "assets/app-industrial.jpg",
+   "size": 80726,
+   "sha256": "6eeef1306b02b589f610c3eb506733a156ea70c54bdf9d7562802938e6090cbb"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-marine.jpg.b64",
+   "path": "assets/app-marine.jpg",
+   "size": 98885,
+   "sha256": "957fbdf55f6088fa964a90ef75e1b5b076203ea59662d9022e7a4e665273ab01"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-powder.jpg.b64",
+   "path": "assets/app-powder.jpg",
+   "size": 71292,
+   "sha256": "6fe5aee08d25b07715122502a303957d573c1e0d120fba350910007aebf42aa8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-protective.jpg.b64",
+   "path": "assets/app-protective.jpg",
+   "size": 97313,
+   "sha256": "9a02cadcc91b344df97a2eeaca0a711fe44cc05c2ffdb502cf1bc1a999ae482a"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/app-tank-lining.jpg.b64",
+   "path": "assets/app-tank-lining.jpg",
+   "size": 77608,
+   "sha256": "73f39b501236024d6fabf4d25d0ca995812feb98f1b4bc9ca43ea2457dc5ef92"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-acrylic.jpg.b64",
+   "path": "assets/cat-acrylic.jpg",
+   "size": 79564,
+   "sha256": "1d93921fe8abdd1a44fa2721dcbc64f3a181b31f198d88d94f71c603515a5fce"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-alkyd.jpg.b64",
+   "path": "assets/cat-alkyd.jpg",
+   "size": 78166,
+   "sha256": "8df19b31096d93775ad15b1b4166260cbf785c27c443d4c2b5b4a22c165030a8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-amino.jpg.b64",
+   "path": "assets/cat-amino.jpg",
+   "size": 70894,
+   "sha256": "a18f26cf34d1c2d2c4e52cc0e07eef9fc975f43ff1483ce64ccd081337ae93b7"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-epoxy.jpg.b64",
+   "path": "assets/cat-epoxy.jpg",
+   "size": 79821,
+   "sha256": "277bd542186d93cff78c2f8b7902746be36f3c55f70cd780426df0d45e63e7f1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-polyamide.jpg.b64",
+   "path": "assets/cat-polyamide.jpg",
+   "size": 70393,
+   "sha256": "a6d59ee7529f7d9b925351d91f94f6125d7db14fa4239e0649350e84821e712e"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-polyester.jpg.b64",
+   "path": "assets/cat-polyester.jpg",
+   "size": 82223,
+   "sha256": "32ea1dac29264b1ceacd581ffa26190dbb8fc76f05011044acacb4cc86eaf371"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cat-specialty.jpg.b64",
+   "path": "assets/cat-specialty.jpg",
+   "size": 79710,
+   "sha256": "03a66c8e93a12db9501659d782859b71e5847bf70668aa91de85ce186a781d4c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/contact-map.jpg.b64",
+   "path": "assets/contact-map.jpg",
+   "size": 76650,
+   "sha256": "ec0e9d9ed1f34360f693a78eea4c03f307ae37f1fee25e9391b9093904dea967"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/contact-pipette.jpg.b64",
+   "path": "assets/contact-pipette.jpg",
+   "size": 54848,
+   "sha256": "c1c51dc270a10860143e2ce9c61bfadfb22627d6a89a7f05a03e6196148a2b21"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cta-flask.jpg.b64",
+   "path": "assets/cta-flask.jpg",
+   "size": 112544,
+   "sha256": "cb5593ef7de8f5e2768227d42c2123af6a841f8cbcf2df3a192e92d1ce712bec"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/cta-tanks.jpg.b64",
+   "path": "assets/cta-tanks.jpg",
+   "size": 166549,
+   "sha256": "1d1619a951ad1e107c28baf6fb6970dac50c69db4051f3a856c96372efcb1395"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-applications.jpg.b64",
+   "path": "assets/hero-applications.jpg",
+   "size": 112817,
+   "sha256": "faea518a5505f15620f158feb40d7fea8572ee78ed69d1c1c6b15b0ae15fd4d5"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-contact.jpg.b64",
+   "path": "assets/hero-contact.jpg",
+   "size": 104161,
+   "sha256": "e298d2fc640cc4ffbc6666d83afe11c342f0f26fafb615b2f9d18605a061db44"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-flask.jpg.b64",
+   "path": "assets/hero-flask.jpg",
+   "size": 166727,
+   "sha256": "5dd37e92ad847b169ea505256394502067b1c675c609f6b0e7d5655f2b3b1c39"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-flooring.jpg.b64",
+   "path": "assets/hero-flooring.jpg",
+   "size": 97033,
+   "sha256": "f1d4554d3f58968ff9fde2a98bba571a8cd0d155445f4aefcf787ade0dd79b3f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-flooring.mp4.b64",
+   "path": "assets/hero-flooring.mp4",
+   "size": 619164,
+   "sha256": "bbb75f6343c31d33f971c143daa0aa9472847a96f2809ed787728275803d815c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-industries.jpg.b64",
+   "path": "assets/hero-industries.jpg",
+   "size": 131663,
+   "sha256": "569a959c23c815b7d4b6dc75d34f227f3b3dfdec2a2c3b7f4136436c22881099"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-lab.jpg.b64",
+   "path": "assets/hero-lab.jpg",
+   "size": 74127,
+   "sha256": "b2a97f231902096c53898e1333e1fc77891e099d7ff013c149dc3f3abb0a53ea"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-lab.mp4.b64",
+   "path": "assets/hero-lab.mp4",
+   "size": 359101,
+   "sha256": "f412d94224bb51271cb93f555809aad2034dba8f8780dd262c13fb31165d881f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-pour.jpg.b64",
+   "path": "assets/hero-pour.jpg",
+   "size": 230692,
+   "sha256": "22cf2b3b462be3deebe41799031fbfc2b35ed2b11be23e894d39a59de1958733"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-pour.mp4.b64",
+   "path": "assets/hero-pour.mp4",
+   "size": 539815,
+   "sha256": "ff0261210af08fe205012c3ac3555423e16406b58292ea22001cfd8f6eed57ea"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-products.jpg.b64",
+   "path": "assets/hero-products.jpg",
+   "size": 106155,
+   "sha256": "36645e3fbece9ab31cea43d7e501788b16c0fc21a485c4810d2b0089e1ff141f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-quality.jpg.b64",
+   "path": "assets/hero-quality.jpg",
+   "size": 132767,
+   "sha256": "a9bc4788ef8b243d14f663adf4d3bda385329122db2e6f303c7d238ab2441fb0"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-quote.jpg.b64",
+   "path": "assets/hero-quote.jpg",
+   "size": 83899,
+   "sha256": "e4aee6997ddeb2f81b0d8237a2878f711e297f625eb20b4db303a704348d8a20"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-slide1.mp4.b64",
+   "path": "assets/hero-slide1.mp4",
+   "size": 405779,
+   "sha256": "99632db803fa1f010e2e1584fa26aeaaad69525f724bb2b5b0a37359272f106d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/hero-tanks.jpg.b64",
+   "path": "assets/hero-tanks.jpg",
+   "size": 156635,
+   "sha256": "a7aed21f7c50d50ed09b8ab74a74594d2b08301cc77f6c3187ca92cbae13427a"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/ind-adhesives.jpg.b64",
+   "path": "assets/ind-adhesives.jpg",
+   "size": 101092,
+   "sha256": "a054c22956e63d67b7991144f0a83d89cf12e160d0ab96446082e99e7dab9a6d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/ind-construction.jpg.b64",
+   "path": "assets/ind-construction.jpg",
+   "size": 210339,
+   "sha256": "297772d3e4b6e2f98493644682e987d703d15c93362cbceb08a06049cc0c3d2b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/ind-frp.jpg.b64",
+   "path": "assets/ind-frp.jpg",
+   "size": 83501,
+   "sha256": "65fab36d2dac4009c90cbc44e19e9bc54d515b5d79cb6a519dfbefba8971b0d7"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/ind-inks.jpg.b64",
+   "path": "assets/ind-inks.jpg",
+   "size": 131016,
+   "sha256": "a2fb05677c7af7c4c7014d2d7ea330b196367774c2aabfaace43572fc741004d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/ind-paints.jpg.b64",
+   "path": "assets/ind-paints.jpg",
+   "size": 143302,
+   "sha256": "60c6d465b1a23436244d9e5b05972cd0753772eed5b939bda4f02f5a476b6ec4"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/main-flask.jpg.b64",
+   "path": "assets/main-flask.jpg",
+   "size": 206081,
+   "sha256": "225cdd08e2533e2bef2b5b5e4997596041787ad2346fa13bb47728c43a982f8d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/manufacturing.jpg.b64",
+   "path": "assets/manufacturing.jpg",
+   "size": 141861,
+   "sha256": "384060c818099d50286f63f5f0f58735442ab3c5a518b80a3b42d625de5e164d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/milestone-wave.jpg.b64",
+   "path": "assets/milestone-wave.jpg",
+   "size": 29909,
+   "sha256": "68289f60b8763b1fc40ca99cb09240f561ef7d1a153e9d3ab108dca1bc9e74a4"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/overview-wave.jpg.b64",
+   "path": "assets/overview-wave.jpg",
+   "size": 47994,
+   "sha256": "e0849bb110b8c5b428a7cf92511995d233bf89188c3193c405f53b5a88a639c7"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/plant-tanks.mp4.b64",
+   "path": "assets/plant-tanks.mp4",
+   "size": 644987,
+   "sha256": "2d23071083a40a0aa5c7f06ed6c02b7a4b715d34aece26e90ec79127bababcad"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-acrylic.jpg.b64",
+   "path": "assets/prod-acrylic.jpg",
+   "size": 39260,
+   "sha256": "0d5dde06136fc3e902aeff7af6c1eb5bf6aee70a3e624d8e42e1e1a92bf472a8"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-alkyd.jpg.b64",
+   "path": "assets/prod-alkyd.jpg",
+   "size": 61410,
+   "sha256": "78087a661e975fbc70abcf91de39c7b7e64fc41a5d64e8752fcd4af5fe885def"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-amino.jpg.b64",
+   "path": "assets/prod-amino.jpg",
+   "size": 79292,
+   "sha256": "d8de7227ecf8612c60586882bc3019a158bee9abe4a30bdf80af9b45083a4a0c"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-epoxy.jpg.b64",
+   "path": "assets/prod-epoxy.jpg",
+   "size": 60631,
+   "sha256": "855c10405fb33211d21174f8d3a68098702a860db3c435368b02698810c66df6"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-ketonic.jpg.b64",
+   "path": "assets/prod-ketonic.jpg",
+   "size": 43050,
+   "sha256": "8132f49fb9ce412fd7ff39cafbf3a456ee16545ca98b8ed82418325a9c86ee6f"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-polyamide.jpg.b64",
+   "path": "assets/prod-polyamide.jpg",
+   "size": 61743,
+   "sha256": "1aea0e2b1bb2f4c4e4b4868868dfe1a728b6aac0f1c465b7a302846fecb8f19d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-pu.jpg.b64",
+   "path": "assets/prod-pu.jpg",
+   "size": 47079,
+   "sha256": "c1bded2edc5141b8b3cfb559145c666bcef1425bf38ee32aa332774f7e26eaf1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/prod-specialty.jpg.b64",
+   "path": "assets/prod-specialty.jpg",
+   "size": 58735,
+   "sha256": "14cfc37e34df8b23bc2f846223dff59acfe74fa1da535b8d826c49fd68f6165e"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rec-acrylic.jpg.b64",
+   "path": "assets/rec-acrylic.jpg",
+   "size": 57214,
+   "sha256": "0b4d7101c7a7a259812febca7662608ba3fcb958264e707ac80eaf14d1d9891e"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rec-alkyd.jpg.b64",
+   "path": "assets/rec-alkyd.jpg",
+   "size": 79123,
+   "sha256": "9361538845a69ca466719fb9ceb17d10e366ae766169f2ca3a3ca0dbff14b6e9"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rec-epoxy.jpg.b64",
+   "path": "assets/rec-epoxy.jpg",
+   "size": 69860,
+   "sha256": "d55f5def5ab9314e017e7472cee042cbd8a5545731d5c73de413bb1f2d9cc35b"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rec-polyamide.jpg.b64",
+   "path": "assets/rec-polyamide.jpg",
+   "size": 64111,
+   "sha256": "f8155eeffa3a4dd6f3d4c9e4b40239784d3abc5123ca42242462b5a3f94dc9a0"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rnd-pipette.jpg.b64",
+   "path": "assets/rnd-pipette.jpg",
+   "size": 65681,
+   "sha256": "01aee04ab5bc5cdafaf805f02e55402b88c21bea644b14fd7a83c4d103a2445d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/rnd-pipette.mp4.b64",
+   "path": "assets/rnd-pipette.mp4",
+   "size": 355832,
+   "sha256": "3f0e5c35a5663f8cd604334a796d07ac70658752bd1c67be5e962612ab316d07"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/spec-pour.jpg.b64",
+   "path": "assets/spec-pour.jpg",
+   "size": 88081,
+   "sha256": "737cdcfa7159138af058501de5c7c5a15baa7c540b8ce154cbcf3dd96d7bbdb3"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/story-flask.jpg.b64",
+   "path": "assets/story-flask.jpg",
+   "size": 95960,
+   "sha256": "33fa64cd7bb44cc8e5e312892e6d4609fd9a318790902a160662670613b62ed1"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/technical-docs.jpg.b64",
+   "path": "assets/technical-docs.jpg",
+   "size": 66739,
+   "sha256": "9eae6fc72630b0f13fa6f0280f143d83e2585f2b46bfff7e3a6bf91fe9dce8ad"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/val-customer.jpg.b64",
+   "path": "assets/val-customer.jpg",
+   "size": 57592,
+   "sha256": "b7d6b9df2d58672aab64d101eb7d837d4ebfd11a07012210acc5c005a1ed8107"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/val-innovation.jpg.b64",
+   "path": "assets/val-innovation.jpg",
+   "size": 79283,
+   "sha256": "822c5d6d66bf90ac34b9560ad81e6a1d684de7b89ba76544f5854fd9b51c4daa"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/val-integrity.jpg.b64",
+   "path": "assets/val-integrity.jpg",
+   "size": 69549,
+   "sha256": "22e7aa2c49ca63e5a9a08c3889578eac793c4edbb811ab5755b0e4db57b53e1d"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/val-quality.jpg.b64",
+   "path": "assets/val-quality.jpg",
+   "size": 70194,
+   "sha256": "6eb0400a9d4a2bbc93eff87af367cde5d3af6e686836c5802dc3329a9f05e7a9"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/val-sustainability.jpg.b64",
+   "path": "assets/val-sustainability.jpg",
+   "size": 51099,
+   "sha256": "c701d2dca864320b584adc1a0fe2afafa3530e44d658ee9b42be8b987c7f0a60"
+  },
+  {
+   "b64": ".github/asset-transfer/assets/why-flask.jpg.b64",
+   "path": "assets/why-flask.jpg",
+   "size": 87900,
+   "sha256": "d355886c7c14251331275ffa3ca2402407e32149589b3ab4daf1cc9529c6099a"
+  }
+ ]
+}
