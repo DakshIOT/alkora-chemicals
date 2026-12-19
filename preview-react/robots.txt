@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /enquiry-cart/
+Disallow: /thank-you/
+
+Sitemap: https://dakshiot.github.io/alkora-chemicals/preview-react/sitemap.xml
