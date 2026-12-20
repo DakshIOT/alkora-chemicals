@@ -1,6 +1,6 @@
 User-Agent: *
 Allow: /
-Disallow: /enquiry-cart/
-Disallow: /thank-you/
+Disallow: /alkora-chemicals/preview-react/enquiry-cart/
+Disallow: /alkora-chemicals/preview-react/thank-you/
 
 Sitemap: https://dakshiot.github.io/alkora-chemicals/preview-react/sitemap.xml
