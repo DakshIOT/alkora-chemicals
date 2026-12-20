@@ -19,7 +19,8 @@
 <meta name="twitter:title" content="Alkora Chemicals — Advanced Resin Solutions">
 <meta name="twitter:description" content="Alkyd, Epoxy & Polyester Resins and Amine Hardeners. Request a quote, TDS or SDS.">
 <meta name="twitter:image" content="assets/alkora/share/home.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122019'/%3E%3Cpath d='M32 12 50 50H40L32 30 24 50H14Z' fill='%23e79c52'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <!--
   ALKORA CHEMICALS — hosted preview build (static, single index.html)
   Theme: same design system/motion as the approved template (GSAP +
@@ -33,7 +34,8 @@
   * ISO 9001 / ISO 14001 / ISO 45001 / REACH / RoHS badges are generated
     placeholders requested for the preview — replace with real certificates.
   * Address (Bharuch, Gujarat) is the template placeholder; Excel had none.
-  * Letter wordmark logo, expanded copy and FAQs are generated.
+  * Expanded copy and FAQs are generated. Header/footer logo is the
+    client-supplied Alkora Chemicals mark (assets/alkora-logo.png).
   * Response-time wording on the thank-you page is a placeholder.
   INTEGRATION POINT: enquiry/quote/TDS/callback forms are demo submissions
   (Request a Quote popup + full quote page) with WhatsApp + mailto handoff to +91 89750 90043 / info@alkorachemicals.com.
@@ -48,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json" id="ld-org">
-{"@context":"https://schema.org","@type":"Organization","name":"Alkora Chemicals","description":"Manufacturer and supplier of Alkyd Resins, Epoxy Resins, Polyester Resins and Amine Hardeners for industrial applications in India.","email":"info@alkorachemicals.com","telephone":"+91-89750-90043","areaServed":"India","knowsAbout":["Alkyd Resins","Epoxy Resins","Polyester Resins","Amine Hardeners","Protective Coatings","Epoxy Flooring","FRP Composites"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Alkora Chemicals","logo":"assets/alkora-logo.png","description":"Manufacturer and supplier of Alkyd Resins, Epoxy Resins, Polyester Resins and Amine Hardeners for industrial applications in India.","email":"info@alkorachemicals.com","telephone":"+91-89750-90043","areaServed":"India","knowsAbout":["Alkyd Resins","Epoxy Resins","Polyester Resins","Amine Hardeners","Protective Coatings","Epoxy Flooring","FRP Composites"]}
 </script>
 <style>
 :root{--bg:#faf5ec;--bg2:#f4ecdc;--card:#fffdf8;--ink:#191d18;--muted:#5f6459;--dark:#122019;--dark2:#1b2c21;
@@ -103,8 +105,11 @@ h1,h2,h3,h4{margin:0;line-height:1.12;letter-spacing:-.015em}
 header{position:sticky;top:0;z-index:60;background:rgba(250,245,236,.97);border-bottom:1px solid var(--line);transition:box-shadow .25s}
 header.scrolled{box-shadow:0 10px 30px rgba(60,45,15,.13);backdrop-filter:blur(10px)}
 .hd{display:flex;align-items:center;gap:18px;height:66px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.02em;line-height:1}
-.logo-badge{width:40px;height:40px;border-radius:11px;background:linear-gradient(145deg,#22382a,var(--dark));display:grid;place-items:center;color:var(--orange-l);font-size:22px;font-weight:900;flex:none;box-shadow:0 6px 16px rgba(18,32,25,.25)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.02em;line-height:1;flex:none}
+.logo-mark{display:grid;place-items:center;flex:none}
+.logo-mark img{height:46px;width:auto;object-fit:contain}
+.logo-mark-plate{background:#fffdf8;border:1px solid rgba(255,255,255,.4);border-radius:13px;padding:5px 7px;box-shadow:0 8px 20px rgba(0,0,0,.28)}
+.logo-mark-plate img{height:44px}
 .logo b{font-size:21px;display:block}.logo small{font-size:9.5px;letter-spacing:.34em;color:var(--orange);font-weight:800}
 nav.main{display:flex;gap:19px;margin:0 auto}
 nav.main a{font-size:13.5px;font-weight:600;padding:8px 1px;position:relative;white-space:nowrap}
@@ -476,7 +481,34 @@ footer{background:linear-gradient(180deg,#15231b,#0f1a13);color:#d9d4c4;padding-
 .gal-thumb:hover{transform:translateY(-2px)}
 .gal-thumb.active{border-color:var(--orange)}
 .gal-thumb:focus-visible{outline:3px solid var(--orange-l);outline-offset:2px}
+.prod-support{display:none}
 @media(max-width:640px){.prod-thumbs{gap:9px}.gal-thumb{border-radius:11px}.gal-nav{width:38px;height:38px;font-size:21px}.gal-cap{font-size:11px;left:9px;bottom:9px}.gal-count{right:9px;bottom:9px;font-size:11px}}
+/* desktop grade pages: gallery and details columns end together —
+   the support panel stretches to fill the details column and the main
+   gallery image stretches if the details run taller, so no dead blank
+   space is left beside or below the gallery */
+@media(min-width:901px){
+ .prod-layout{align-items:stretch;padding-bottom:0}
+ .prod-gallery{height:100%}
+ .prod-main{flex:1 1 auto}
+ .prod-thumbs{flex:none}
+ .prod-info{display:flex;flex-direction:column;min-width:0}
+ .prod-info>p{margin-bottom:0}
+ .prod-info .spec-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+ .prod-info .spec-strip span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:54px;border-radius:12px;line-height:1.35}
+ .prod-info .hero-cta{gap:10px}
+ .prod-info .hero-cta .btn{padding:12px 18px}
+ .prod-support{display:flex;flex-direction:column;justify-content:center;flex:1 1 auto;min-height:138px;margin-top:18px;background:linear-gradient(180deg,#f6f1e2,var(--olive-bg));border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+ .prod-support-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px}
+ .prod-support-head b{font-size:14px;font-weight:900}
+ .prod-support-head button{background:none;border:0;padding:4px 0;font:inherit;cursor:pointer}
+ .prod-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+ .prod-trust>div{min-width:0}
+ .prod-trust svg{width:24px;height:24px;stroke:var(--olive);margin-bottom:6px}
+ .prod-trust b{display:block;font-size:13px;line-height:1.3;margin-bottom:3px}
+ .prod-trust span{display:block;font-size:12px;line-height:1.45;color:var(--muted)}
+ .prod-spec-section{padding-top:36px}
+}
 .spec-strip{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .spec-strip span{background:var(--olive-bg);border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:12.5px;font-weight:700;color:var(--olive-d)}
 table.spec{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -765,7 +797,7 @@ table.spec tr:hover td{background:#faf3e2}
  .toast{width:calc(100vw - 28px);justify-content:space-between;font-size:13px;bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
 @media(max-width:430px){
- .logo b{font-size:18px}.logo-badge{width:36px;height:36px;font-size:19px}
+ .logo b{font-size:18px}.logo-mark img{height:40px}.logo-mark-plate img{height:42px}
  .dark-band .band-list{grid-template-columns:1fr}
  .cat-pill{flex:1 1 42%}
  .recent-strip{grid-template-columns:repeat(2,1fr);gap:12px}
@@ -999,7 +1031,7 @@ var currentPage="home", currentParam="", lastRef="", lastEnquiryText="", lastSum
 var shopState={cat:"all",q:"",app:"all",sort:"featured"};
 /* ================= chrome ================= */
 var NAV=[["Home","home"],["About","about"],["Products","products"],["Industries","industries"],["Applications","applications"],["Quality","quality"],["Technical","technical"],["Contact","contact"]];
-function logoHtml(){return '<a class="logo" href="#/home" aria-label="Alkora Chemicals home"><span class="logo-badge">A</span><span><b>ALKORA</b><small>CHEMICALS</small></span></a>'}
+function logoHtml(plate){return '<a class="logo" href="#/home" aria-label="Alkora Chemicals home"><span class="logo-mark'+(plate?" logo-mark-plate":"")+'"><img src="assets/alkora-logo.png" alt="" width="343" height="384"></span><span><b>ALKORA</b><small>CHEMICALS</small></span></a>'}
 function renderChrome(){
  var links=NAV.map(function(l){return '<a href="#/'+l[1]+'" class="'+(currentPage===l[1]?"active":"")+'">'+l[0]+"</a>"}).join("");
  document.getElementById("site-header").innerHTML='<div class="wrap hd">'+logoHtml()+
@@ -1019,7 +1051,7 @@ function renderChrome(){
   '<a class="btn btn-wa" target="_blank" rel="noopener" href="'+waLink("Hello Alkora Chemicals, I would like product information and a quotation.")+'">'+icon("wa")+" Chat on WhatsApp</a>"+
   '<a class="btn btn-outline" href="tel:+918975090043">'+icon("phone")+" Call "+PHONE+"</a></div>";
  document.getElementById("site-footer").innerHTML='<div class="wrap"><div class="ft">'+
-  "<div>"+logoHtml()+'<p>Advanced resin solutions for industrial applications — Alkyd, Epoxy and Polyester Resins with Amine Hardeners for paints, coatings, flooring, FRP, marine and protective systems across India.</p>'+
+  "<div>"+logoHtml(true)+'<p>Advanced resin solutions for industrial applications — Alkyd, Epoxy and Polyester Resins with Amine Hardeners for paints, coatings, flooring, FRP, marine and protective systems across India.</p>'+
   '<div class="ft-iso" style="margin:14px 0 0">'+CERTS.map(function(c){return "<span>"+c[0]+"</span>"}).join("")+"</div></div>"+
   "<div><h4>Quick Links</h4><ul>"+NAV.map(function(l){return '<li><a href="#/'+l[1]+'">'+l[0]+"</a></li>"}).join("")+"</ul></div>"+
   "<div><h4>Our Products</h4><ul>"+Object.keys(CATS).map(function(k){return '<li><a href="#/products" onclick="setCat(\''+k+'\')">'+CATS[k].name+"</a></li>"}).join("")+
@@ -1587,7 +1619,7 @@ function pageProduct(id){
  '<div class="prod-thumbs">'+gal.map(function(im,i){
    return '<button type="button" class="gal-thumb'+(i===0?" active":"")+'" data-src="'+im[0]+'" data-cap="'+esc(im[1])+'" data-alt="'+esc(im[2])+'" aria-pressed="'+(i===0)+'" aria-label="View image '+(i+1)+': '+esc(im[1])+'" onclick="setGallery(this)"><img loading="lazy" src="'+im[0]+'" alt=""></button>';
  }).join("")+"</div></div>"+
- '<div class="rv"><span class="eyebrow" style="color:'+c.color+'">'+g.code+" · "+c.name+"</span>"+
+ '<div class="prod-info rv"><span class="eyebrow" style="color:'+c.color+'">'+g.code+" · "+c.name+"</span>"+
  '<h1 style="font-size:clamp(28px,3.6vw,40px);font-weight:900;margin:8px 0 12px">'+esc(g.code+" "+g.name)+"</h1>"+
  '<p style="color:var(--muted);font-size:15.5px">'+esc(g.desc)+"</p>"+
  '<div class="spec-strip">'+g.specs.slice(0,3).map(function(s){return "<span>"+esc(s[0])+": "+esc(s[1])+"</span>"}).join("")+"</div>"+
@@ -1598,8 +1630,14 @@ function pageProduct(id){
  '<button class="btn btn-outline" onclick="openDocRequest(\''+g.code+" "+g.name+'\')">'+icon("download")+"TDS / SDS</button></div>"+
  '<p style="font-size:12.5px;color:var(--muted);margin-top:16px">Quotation prepared against your quantity, packaging and delivery location. '+
  '<a class="link-arrow" target="_blank" rel="noopener" href="'+waLink("Hello Alkora Chemicals, I would like a quotation for "+g.code+" "+g.name+".")+'">Ask on WhatsApp '+icon("arrow")+"</a></p>"+
- "</div></div>"+
- '<section><div class="wrap" style="padding:0">'+secHead("Specification","Technical Specification — "+g.code,"Indicative values; confirm against the current TDS for your batch.")+
+ '<div class="prod-support"><div class="prod-support-head"><b>Technical &amp; Buying Support</b>'+
+ '<button type="button" class="link-arrow" onclick="openCallback(\''+g.code+" "+g.name+'\')">Expert Callback '+icon("arrow")+"</button></div>"+
+ '<div class="prod-trust">'+
+ "<div>"+icon("shield")+"<b>Batch-Wise Quality Checks</b><span>Specification-led release with retained batch samples.</span></div>"+
+ "<div>"+icon("flask")+"<b>Grade-Selection Help</b><span>Shortlisting by substrate, process and cure conditions.</span></div>"+
+ "<div>"+icon("doc")+"<b>TDS / SDS Support</b><span>Current documents for your approval and audit file.</span></div>"+
+ "</div></div></div></div>"+
+ '<section class="prod-spec-section"><div class="wrap" style="padding:0">'+secHead("Specification","Technical Specification — "+g.code,"Indicative values; confirm against the current TDS for your batch.")+
  '<div class="split" style="align-items:start"><table class="spec"><tr><th>Property</th><th>'+g.code+"</th></tr>"+
  g.specs.map(function(s){return "<tr><td><b>"+esc(s[0])+"</b></td><td>"+esc(s[1])+"</td></tr>"}).join("")+
  "<tr><td><b>Packaging</b></td><td>"+esc(g.pack.join(" · "))+"</td></tr>"+

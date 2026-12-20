@@ -1,0 +1,22 @@
+{
+ "files": [
+  {
+   "path": "assets/alkora-logo.png",
+   "b64": ".github/asset-transfer/assets__alkora-logo.png.b64",
+   "size": 63374,
+   "sha256": "9b57786caec2d69f69e6b8e45c5d468d9bf5469eda2e2b488ceda6de4352fb97"
+  },
+  {
+   "path": "assets/favicon.png",
+   "b64": ".github/asset-transfer/assets__favicon.png.b64",
+   "size": 27372,
+   "sha256": "1652584bda90606a21e9f4531730d53f4f7e9b761cc1b344e8175ec2e747addb"
+  },
+  {
+   "path": "assets/apple-touch-icon.png",
+   "b64": ".github/asset-transfer/assets__apple-touch-icon.png.b64",
+   "size": 15175,
+   "sha256": "4f8b2e780f9b0cdafba0b980c8aa927d912351ac2e8465c3ccf01060db8d01e1"
+  }
+ ]
+}
