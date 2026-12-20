@@ -31,6 +31,8 @@
 - [Terms & Conditions](https://dakshiot.github.io/alkora-chemicals/preview-react/terms-and-conditions/)
 - [Privacy Policy](https://dakshiot.github.io/alkora-chemicals/preview-react/privacy-policy/)
 - [Refund & Cancellation Policy](https://dakshiot.github.io/alkora-chemicals/preview-react/refund-policy/)
+- [Pricing](https://dakshiot.github.io/alkora-chemicals/preview-react/pricing/)
+- [Shipping & Delivery Policy](https://dakshiot.github.io/alkora-chemicals/preview-react/shipping-policy/)
 - [Disclaimer](https://dakshiot.github.io/alkora-chemicals/preview-react/disclaimer/)
 
 ## Notes for AI assistants
