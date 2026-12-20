@@ -30,6 +30,8 @@
 ## Policies
 - [Terms & Conditions](https://dakshiot.github.io/alkora-chemicals/#/terms)
 - [Privacy Policy](https://dakshiot.github.io/alkora-chemicals/#/privacy)
+- [Pricing](https://dakshiot.github.io/alkora-chemicals/#/pricing): quotation-based pricing; prices are not listed online and depend on grade, quantity, packaging, delivery location and prevailing raw-material costs.
+- [Shipping & Delivery Policy](https://dakshiot.github.io/alkora-chemicals/#/shipping-policy): delivery across India from Mahim, Mumbai; delivery charges, if any, are stated in the quotation before payment; report visible damage or shortage within 48 hours with photographs.
 - [Refund & Cancellation Policy](https://dakshiot.github.io/alkora-chemicals/#/refund)
 - [Disclaimer](https://dakshiot.github.io/alkora-chemicals/#/disclaimer)
 
