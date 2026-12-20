@@ -13,7 +13,7 @@ if (existsSync('.github/asset-transfer/manifest.json')) {
 
 const KEEP = new Set([
   '.git', '.github', '.gitignore', 'index.html', 'space.json', 'README.md',
-  'package.json', 'package-lock.json', 'scripts', 'assets', 'out', 'node_modules', 'preview-react',
+  'package.json', 'package-lock.json', 'scripts', 'assets', 'out', 'node_modules', 'preview-react', 'llms.txt', 'robots.txt', 'sitemap.xml',
 ]);
 
 if (existsSync('.cleanup-pending')) {
@@ -40,6 +40,7 @@ rmSync('out', { recursive: true, force: true });
 mkdirSync('out', { recursive: true });
 cpSync('index.html', 'out/index.html');
 cpSync('assets', 'out/assets', { recursive: true });
+for (const f of ['llms.txt', 'robots.txt', 'sitemap.xml']) if (existsSync(f)) cpSync(f, 'out/' + f);
 if (existsSync('preview-react')) cpSync('preview-react', 'out/preview-react', { recursive: true });
 if (existsSync('space.json')) cpSync('space.json', 'out/space.json');
 writeFileSync('out/.nojekyll', '');

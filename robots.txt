@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /alkora-chemicals/
+
+# Alkora Chemicals — resin manufacturer & supplier, Mahim, Mumbai
+Sitemap: https://dakshiot.github.io/alkora-chemicals/sitemap.xml
