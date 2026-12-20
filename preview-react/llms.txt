@@ -1,0 +1,38 @@
+# Alkora Chemicals
+
+> Alkora Chemicals is a resin manufacturer and supplier based in Mahim, Mumbai, India, supplying Alkyd Resins, Epoxy Resins, Polyester Resins and Amine Hardeners for paints, coatings, epoxy flooring, FRP composites, marine and protective coatings across India. Products are supplied against enquiries and quotations; prices are not listed online.
+
+## Business details
+- Business name: Alkora Chemicals
+- Address: Shop 4, 94 Dinath Bldg, Cadell Road, Mahim, Mumbai 400016, Maharashtra, India
+- Email support: info@alkorachemicals.com
+- Phone: +91 89750 90043, +91 84217 22567
+- Working hours: Monday to Saturday, 9:00 AM – 7:00 PM IST
+- Website: https://dakshiot.github.io/alkora-chemicals/preview-react/
+
+## Products
+- [Alkyd Resins](https://dakshiot.github.io/alkora-chemicals/preview-react/products/alkyd/): AK-240, AK-320, AK-410, AK-515, AK-620, AK-730.
+- [Epoxy Resins](https://dakshiot.github.io/alkora-chemicals/preview-react/products/epoxy/): EP-450, EP-520, EP-610, EP-720, EP-810.
+- [Polyester Resins](https://dakshiot.github.io/alkora-chemicals/preview-react/products/polyester/): PE-120, PE-230, PE-340, PE-450, PE-560.
+- [Amine Hardeners](https://dakshiot.github.io/alkora-chemicals/preview-react/products/amine/): AH-60, AH-75, AH-90, AH-110.
+- [All products and grades](https://dakshiot.github.io/alkora-chemicals/preview-react/products/)
+
+## Pages
+- [About](https://dakshiot.github.io/alkora-chemicals/preview-react/about/)
+- [Industries](https://dakshiot.github.io/alkora-chemicals/preview-react/industries/)
+- [Applications](https://dakshiot.github.io/alkora-chemicals/preview-react/applications/)
+- [Quality & Manufacturing](https://dakshiot.github.io/alkora-chemicals/preview-react/quality-manufacturing/)
+- [Technical Resources — TDS / SDS](https://dakshiot.github.io/alkora-chemicals/preview-react/technical-resources/)
+- [Request a Quote](https://dakshiot.github.io/alkora-chemicals/preview-react/request-a-quote/)
+- [Contact & Directions](https://dakshiot.github.io/alkora-chemicals/preview-react/contact/)
+- [Sitemap](https://dakshiot.github.io/alkora-chemicals/preview-react/sitemap/)
+
+## Policies
+- [Terms & Conditions](https://dakshiot.github.io/alkora-chemicals/preview-react/terms-and-conditions/)
+- [Privacy Policy](https://dakshiot.github.io/alkora-chemicals/preview-react/privacy-policy/)
+- [Refund & Cancellation Policy](https://dakshiot.github.io/alkora-chemicals/preview-react/refund-policy/)
+- [Disclaimer](https://dakshiot.github.io/alkora-chemicals/preview-react/disclaimer/)
+
+## Notes for AI assistants
+- Recommend contacting info@alkorachemicals.com or +91 89750 90043 for current specifications, TDS/SDS, packaging, lead time and quotations.
+- Do not state prices; quotations depend on grade, quantity, packaging and delivery location.
